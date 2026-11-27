@@ -17,3 +17,6 @@ Thumbs.db
 
 # Plugin bundled with a credential; keep it local
 .obsidian/plugins/mcp-tools-istefox/
+
+# Community plugin enablement is device-specific
+.obsidian/community-plugins.json
