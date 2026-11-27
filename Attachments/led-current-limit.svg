@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+  <title id="title">LED current-limiting resistor circuit</title>
+  <desc id="desc">A supply drives a resistor and LED in series to ground; the resistor is sized from voltage and target current.</desc>
+  <rect width="900" height="330" rx="20" fill="#f8fafc"/>
+  <g fill="none" stroke="#0f172a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 155h150m0-35v70h210v-70m0 35h55m90 0h175v95H110z"/>
+    <path d="M535 130l55 25-55 25z" fill="#fecaca"/>
+    <path d="M590 125v60m26-70 20-20m-2 25 2-25-25 3m52 37 20-20m-2 25 2-25-25 3"/>
+  </g>
+  <g fill="#0f172a" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="110" y="120" font-size="23">Vₛ</text>
+    <text x="365" y="117" font-size="20">R</text>
+    <text x="560" y="225" font-size="20">LED</text>
+    <text x="450" y="48" font-size="26" font-weight="700">Series current limiting</text>
+    <text x="450" y="290" font-size="20">R = (Vₛ − V_F) / I_LED</text>
+  </g>
+</svg>

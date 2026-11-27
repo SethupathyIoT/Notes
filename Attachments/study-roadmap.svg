@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 420" role="img" aria-labelledby="t d">
+<title id="t">Digital electronics study path</title><desc id="d">Five stages connect signals, binary data, logic design, stateful systems, and processor architecture.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#1e3a5f"/></linearGradient></defs>
+<rect width="1500" height="420" rx="30" fill="url(#bg)"/>
+<text x="64" y="76" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#e2e8f0">A visual route through digital electronics</text>
+<text x="64" y="112" font-family="Arial,sans-serif" font-size="17" fill="#cbd5e1">Start with the signal. Follow the bit. Build the system.</text>
+<g font-family="Arial,sans-serif">
+<rect x="65" y="170" width="230" height="148" rx="20" fill="#dbeafe"/><text x="92" y="210" font-size="15" font-weight="700" fill="#1d4ed8">01 · FOUNDATION</text><text x="92" y="250" font-size="23" font-weight="700" fill="#0f172a">Signals &amp; bits</text><text x="92" y="282" font-size="15" fill="#334155">voltages → 0 and 1</text>
+<rect x="355" y="170" width="230" height="148" rx="20" fill="#ccfbf1"/><text x="382" y="210" font-size="15" font-weight="700" fill="#0f766e">02 · REPRESENT</text><text x="382" y="250" font-size="23" font-weight="700" fill="#0f172a">Numbers &amp; codes</text><text x="382" y="282" font-size="15" fill="#334155">bits → meaning</text>
+<rect x="645" y="170" width="230" height="148" rx="20" fill="#ede9fe"/><text x="672" y="210" font-size="15" font-weight="700" fill="#7c3aed">03 · DESIGN</text><text x="672" y="250" font-size="23" font-weight="700" fill="#0f172a">Logic &amp; arithmetic</text><text x="672" y="282" font-size="15" fill="#334155">truth tables → gates</text>
+<rect x="935" y="170" width="230" height="148" rx="20" fill="#ffedd5"/><text x="962" y="210" font-size="15" font-weight="700" fill="#c2410c">04 · REMEMBER</text><text x="962" y="250" font-size="23" font-weight="700" fill="#0f172a">State &amp; timing</text><text x="962" y="282" font-size="15" fill="#334155">flip-flops → machines</text>
+<rect x="1225" y="170" width="230" height="148" rx="20" fill="#dcfce7"/><text x="1252" y="210" font-size="15" font-weight="700" fill="#15803d">05 · INTEGRATE</text><text x="1252" y="250" font-size="23" font-weight="700" fill="#0f172a">Systems</text><text x="1252" y="282" font-size="15" fill="#334155">memory → CPU → I/O</text>
+</g>
+<g stroke="#94a3b8" stroke-width="4" fill="none"><path d="M300 244 H345 M590 244 H635 M880 244 H925 M1170 244 H1215"/></g><g fill="#94a3b8"><path d="M345 244 l-13 -8 v16 z M635 244 l-13 -8 v16 z M925 244 l-13 -8 v16 z M1215 244 l-13 -8 v16 z"/></g>
+<text x="66" y="370" font-family="Arial,sans-serif" font-size="15" fill="#cbd5e1">Each stage has a focused note, worked examples, and diagrams stored locally in this vault.</text>
+</svg>

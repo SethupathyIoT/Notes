@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="240" viewBox="0 0 700 240" font-family="Arial, Helvetica, sans-serif">
+  <rect width="700" height="240" fill="#ffffff"/>
+  <text x="20" y="28" font-size="18" font-weight="bold" fill="#222">SPI mode 0 write to a 25Cxx: WREN, then write 3 bytes</text>
+  <g font-size="13" fill="#455a64">
+    <text x="20" y="78">CS</text>
+    <text x="20" y="120">SCK</text>
+    <text x="20" y="162">MOSI</text>
+  </g>
+  <g stroke="#90a4ae" stroke-width="2" fill="none">
+    <polyline points="70,70 330,70 330,60 390,60 680,60"/>
+    <polyline points="70,110 330,110 330,100 390,100 680,100"/>
+    <polyline points="50,100 60,70 70,100 80,70 90,100 100,70 110,100 120,70 130,100 140,70 150,100 160,70 170,100 180,70 190,100 200,70 210,100 220,70 230,100 240,70 250,100 260,70 270,100 280,70 290,100 300,70 310,100 320,70 330,100"/>
+  </g>
+  <text x="100" y="192" font-size="12" fill="#263238">write enable</text>
+  <text x="360" y="192" font-size="12" fill="#263238">write command, address, data</text>
+  <text x="330" y="215" font-size="12" fill="#ff6f00">CS rising edge latches the internal write</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="title desc">
+<title id="title">How an inductor stores energy</title><desc id="desc">A coil carrying current creates magnetic field loops. A changing current creates an opposing induced voltage.</desc>
+<rect width="900" height="380" rx="22" fill="#f6f8fc"/>
+<text x="40" y="48" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#14243a">An inductor stores energy in a magnetic field</text>
+<g fill="none" stroke="#2563eb" stroke-width="3" opacity=".72">
+<path d="M235 188 C235 92 664 92 664 188 C664 284 235 284 235 188"/>
+<path d="M270 188 C270 113 629 113 629 188 C629 263 270 263 270 188"/>
+<path d="M310 188 C310 135 589 135 589 188 C589 241 310 241 310 188"/>
+</g>
+<path d="M70 188 H260 M640 188 H830" stroke="#25364d" stroke-width="7" fill="none"/>
+<g fill="none" stroke="#d97706" stroke-width="8">
+<path d="M290 188 C290 128 340 128 340 188 C340 248 390 248 390 188 C390 128 440 128 440 188 C440 248 490 248 490 188 C490 128 540 128 540 188 C540 248 590 248 590 188"/>
+</g>
+<path d="M105 157 H190" stroke="#15803d" stroke-width="4"/><path d="M190 157 l-14 -9 v18 z" fill="#15803d"/>
+<text x="105" y="140" font-family="Arial,sans-serif" font-size="18" fill="#166534">current i</text>
+<path d="M705 220 H790" stroke="#b91c1c" stroke-width="4"/><path d="M705 220 l14 -9 v18 z" fill="#b91c1c"/>
+<text x="700" y="250" font-family="Arial,sans-serif" font-size="17" fill="#991b1b">induced voltage opposes</text>
+<text x="700" y="273" font-family="Arial,sans-serif" font-size="17" fill="#991b1b">a change in current</text>
+<text x="369" y="318" font-family="Arial,sans-serif" font-size="18" fill="#1e3a8a">magnetic flux around the coil</text>
+<text x="40" y="352" font-family="Arial,sans-serif" font-size="16" fill="#475569">More current → stronger field. Faster current change → larger induced voltage.</text>
+</svg>

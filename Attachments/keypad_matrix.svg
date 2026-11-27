@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="Arial, Helvetica, sans-serif">
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="20" y="28" font-size="18" font-weight="bold" fill="#222">4x4 keypad scan (8051 calculator wiring)</text>
+
+  <!-- row wires (x1..x4) -->
+  <g stroke="#90a4ae" stroke-width="3">
+    <line x1="120" y1="85" x2="500" y2="85"/>
+    <line x1="120" y1="165" x2="500" y2="165" stroke="#e53935"/>
+    <line x1="120" y1="245" x2="500" y2="245"/>
+    <line x1="120" y1="325" x2="500" y2="325"/>
+  </g>
+  <!-- column wires (y1..y4) -->
+  <g stroke="#90a4ae" stroke-width="3">
+    <line x1="180" y1="55" x2="180" y2="370"/>
+    <line x1="270" y1="55" x2="270" y2="370" stroke="#e53935"/>
+    <line x1="360" y1="55" x2="360" y2="370"/>
+    <line x1="450" y1="55" x2="450" y2="370"/>
+  </g>
+
+  <!-- keys -->
+  <g stroke="#455a64" stroke-width="2" fill="#ffffff">
+    <rect x="150" y="62" width="60" height="46" rx="8"/><rect x="240" y="62" width="60" height="46" rx="8"/><rect x="330" y="62" width="60" height="46" rx="8"/><rect x="420" y="62" width="60" height="46" rx="8"/>
+    <rect x="150" y="142" width="60" height="46" rx="8"/><rect x="240" y="142" width="60" height="46" rx="8" fill="#ffcdd2" stroke="#e53935"/><rect x="330" y="142" width="60" height="46" rx="8"/><rect x="420" y="142" width="60" height="46" rx="8"/>
+    <rect x="150" y="222" width="60" height="46" rx="8"/><rect x="240" y="222" width="60" height="46" rx="8"/><rect x="330" y="222" width="60" height="46" rx="8"/><rect x="420" y="222" width="60" height="46" rx="8"/>
+    <rect x="150" y="302" width="60" height="46" rx="8"/><rect x="240" y="302" width="60" height="46" rx="8"/><rect x="330" y="302" width="60" height="46" rx="8"/><rect x="420" y="302" width="60" height="46" rx="8"/>
+  </g>
+  <g font-size="20" font-weight="bold" fill="#222" text-anchor="middle">
+    <text x="180" y="92">7</text><text x="270" y="92">8</text><text x="360" y="92">9</text><text x="450" y="92">/</text>
+    <text x="180" y="172">4</text><text x="270" y="172">5</text><text x="360" y="172">6</text><text x="450" y="172">X</text>
+    <text x="180" y="252">1</text><text x="270" y="252">2</text><text x="360" y="252">3</text><text x="450" y="252">-</text>
+    <text x="180" y="332">C</text><text x="270" y="332">0</text><text x="360" y="332">=</text><text x="450" y="332">+</text>
+  </g>
+
+  <!-- row labels -->
+  <g font-size="14" fill="#222">
+    <text x="20" y="90">x1 P3.0</text>
+    <text x="20" y="170" fill="#e53935" font-weight="bold">x2 P3.1 = 0</text>
+    <text x="20" y="250">x3 P3.2</text>
+    <text x="20" y="330">x4 P3.3</text>
+  </g>
+  <!-- column labels -->
+  <g font-size="14" fill="#222" text-anchor="middle">
+    <text x="180" y="392">y1 P3.4</text>
+    <text x="270" y="392" fill="#e53935" font-weight="bold">y2 P3.5</text>
+    <text x="360" y="392">y3 P3.6</text>
+    <text x="450" y="392">y4 P3.7</text>
+  </g>
+
+  <text x="20" y="418" font-size="13" fill="#444">Rows x1-x4 are outputs. Columns y1-y4 are inputs that read 1 when no key is pressed.</text>
+  <text x="20" y="435" font-size="13" fill="#444">Drive one row LOW at a time, then read the columns. Here x2 = 0 and y2 reads 0, so key 5 is pressed.</text>
+</svg>

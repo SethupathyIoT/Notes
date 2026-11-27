@@ -1,0 +1,450 @@
+/* ==========================================================================
+   IoT Lab — custom snippet
+   Palette: solder-bench teal / amber / slate
+   Scope: body, .home, .cards — safe to copy between vaults
+   ========================================================================== */
+
+/* ---------- design tokens ------------------------------------------------ */
+body {
+  --lab-bg: #f6f8f8;
+  --lab-surface: #ffffff;
+  --lab-surface-2: #eef3f1;
+  --lab-ink: #101b1e;
+  --lab-muted: #586a6f;
+  --lab-accent: #0e7490;
+  --lab-accent-soft: #d9eef0;
+  --lab-warn: #b45309;
+  --lab-warn-soft: #fbeee0;
+  --lab-border: #d8e2e4;
+  --lab-radius: 12px;
+
+  --background-primary: var(--lab-bg);
+  --background-primary-alt: var(--lab-surface);
+  --background-secondary: var(--lab-surface);
+  --background-secondary-alt: var(--lab-surface-2);
+  --background-modifier-border: var(--lab-border);
+  --background-modifier-hover: #e4edf0;
+  --text-normal: var(--lab-ink);
+  --text-muted: var(--lab-muted);
+  --text-faint: #879894;
+  --text-accent: var(--lab-accent);
+  --text-accent-hover: #0b5c73;
+  --interactive-accent: var(--lab-accent);
+  --interactive-accent-hover: #0b5c73;
+  --link-color: var(--lab-accent);
+  --link-color-hover: var(--lab-warn);
+  --tag-color: var(--lab-accent);
+  --tag-background: var(--lab-accent-soft);
+
+  --font-text: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-interface: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-monospace: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+  --font-text-size: 17px;
+  --file-line-width: 46rem;
+  --line-height-normal: 1.68;
+  --p-spacing: 0.85rem;
+  --heading-spacing: 1.9rem;
+  --radius-s: 8px;
+  --radius-m: var(--lab-radius);
+  --radius-l: 16px;
+
+  accent-color: var(--lab-accent);
+}
+
+body.theme-dark {
+  --lab-bg: #0c1113;
+  --lab-surface: #131a1d;
+  --lab-surface-2: #182125;
+  --lab-ink: #e4edf0;
+  --lab-muted: #93a3a8;
+  --lab-accent: #22b8cf;
+  --lab-accent-soft: #12343a;
+  --lab-warn: #f59f00;
+  --lab-warn-soft: #33240a;
+  --lab-border: #233034;
+
+  --background-modifier-hover: #1e2a28;
+  --text-accent-hover: #66d3e3;
+  --interactive-accent-hover: #66d3e3;
+  --link-color-hover: #f5c04a;
+}
+
+/* ---------- reading surface ---------------------------------------------- */
+body .markdown-preview-view,
+body .markdown-source-view.mod-cm6 .cm-scroller {
+  font-family: var(--font-text);
+  font-size: var(--font-text-size);
+  line-height: var(--line-height-normal);
+  padding-inline: clamp(1rem, 4vw, 3rem);
+}
+
+body .markdown-preview-sizer,
+body .markdown-source-view.mod-cm6 .cm-content {
+  max-width: var(--file-line-width);
+  margin-inline: auto;
+}
+
+body .markdown-preview-view p,
+body .markdown-preview-view li {
+  letter-spacing: 0.005em;
+}
+
+/* ---------- headings ------------------------------------------------------ */
+body .markdown-preview-view h1,
+body .markdown-preview-view h2,
+body .markdown-preview-view h3,
+body .markdown-preview-view h4,
+body .markdown-source-view.mod-cm6 .cm-header {
+  font-family: var(--font-text);
+  color: var(--lab-ink);
+  letter-spacing: -0.018em;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+body .markdown-preview-view h1 { font-size: 2.05rem; font-weight: 750; margin-block: 0.4rem 1.1rem; }
+body .markdown-preview-view h2 {
+  font-size: 1.42rem;
+  font-weight: 700;
+  margin-block: 2.2rem 0.8rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--lab-border);
+}
+body .markdown-preview-view h3 { font-size: 1.12rem; font-weight: 680; color: var(--lab-accent); margin-block: 1.6rem 0.5rem; }
+body .markdown-preview-view h4 { font-size: 0.98rem; font-weight: 650; color: var(--lab-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+body .markdown-preview-view h5,
+body .markdown-preview-view h6 { font-size: 0.92rem; color: var(--lab-muted); }
+body .markdown-preview-view h2::before { content: ""; }
+
+/* H1 keeps a short accent rule under the title */
+body .markdown-preview-view h1::after {
+  content: "";
+  display: block;
+  width: 3.2rem;
+  height: 3px;
+  margin-top: 0.7rem;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--lab-accent), var(--lab-warn));
+}
+
+/* ---------- links, bold, highlight --------------------------------------- */
+body .markdown-preview-view a.internal-link,
+body .markdown-preview-view a.external-link {
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--lab-accent) 35%, transparent);
+  transition: border-color 120ms ease, color 120ms ease;
+}
+body .markdown-preview-view a.internal-link:hover,
+body .markdown-preview-view a.external-link:hover {
+  color: var(--lab-warn);
+  border-bottom-color: var(--lab-warn);
+}
+body .markdown-preview-view strong { font-weight: 680; color: var(--lab-ink); }
+body .markdown-preview-view mark {
+  background: color-mix(in srgb, var(--lab-warn) 22%, transparent);
+  color: inherit;
+  padding: 0 0.22em;
+  border-radius: 4px;
+}
+
+/* ---------- callouts ------------------------------------------------------ */
+body .callout {
+  --callout-radius: var(--lab-radius);
+  margin-block: 1.15rem;
+  padding: 0.9rem 1rem 0.95rem 1.05rem;
+  border: 1px solid var(--lab-border);
+  border-left: 3px solid rgb(var(--callout-color));
+  border-radius: var(--callout-radius);
+  background: color-mix(in srgb, rgb(var(--callout-color)) 7%, var(--lab-surface));
+  box-shadow: none;
+}
+body .callout-title { gap: 0.5rem; font-weight: 680; }
+body .callout-title-inner { color: var(--lab-ink); }
+body .callout-content > :first-child { margin-top: 0.35rem; }
+body .callout-content > :last-child { margin-bottom: 0; }
+
+body .callout[data-callout="note"]    { --callout-color: 14, 116, 144; }
+body .callout[data-callout="tip"]     { --callout-color: 47, 158, 68; }
+body .callout[data-callout="success"] { --callout-color: 47, 158, 68; }
+body .callout[data-callout="warning"] { --callout-color: 180, 83, 9; }
+body .callout[data-callout="danger"]  { --callout-color: 194, 37, 92; }
+body .callout[data-callout="example"] { --callout-color: 95, 61, 196; }
+body .callout[data-callout="question"]{ --callout-color: 14, 116, 144; }
+
+/* collapsible + FAQ */
+body .callout.is-collapsible .callout-title { cursor: pointer; }
+body .callout[data-callout="faq"] { --callout-color: 95, 61, 196; }
+body .callout[data-callout="faq"] .callout-title-inner::before {
+  content: "Q ";
+  color: var(--lab-warn);
+  font-weight: 800;
+}
+
+/* ---------- tables -------------------------------------------------------- */
+body .markdown-preview-view table {
+  width: 100%;
+  margin-block: 1.1rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--lab-border);
+  border-radius: var(--lab-radius);
+  overflow: hidden;
+  font-size: 0.94rem;
+}
+body .markdown-preview-view thead th {
+  background: var(--lab-surface-2);
+  color: var(--lab-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--lab-border);
+}
+body .markdown-preview-view td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--lab-border) 65%, transparent);
+  vertical-align: top;
+}
+body .markdown-preview-view tbody tr:last-child td { border-bottom: 0; }
+body .markdown-preview-view tbody tr:nth-child(even) { background: color-mix(in srgb, var(--lab-surface-2) 55%, transparent); }
+body .markdown-preview-view tbody tr:hover { background: var(--lab-accent-soft); }
+
+/* ---------- code ---------------------------------------------------------- */
+body .markdown-preview-view code,
+body .markdown-source-view.mod-cm6 .cm-inline-code {
+  font-family: var(--font-monospace);
+  font-size: 0.86em;
+  color: var(--lab-warn);
+  background: color-mix(in srgb, var(--lab-warn) 10%, transparent);
+  padding: 0.12em 0.35em;
+  border-radius: 6px;
+}
+body .markdown-preview-view pre {
+  border: 1px solid var(--lab-border);
+  border-radius: var(--lab-radius);
+  background: var(--lab-surface-2);
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  line-height: 1.55;
+}
+body .markdown-preview-view pre code {
+  color: var(--lab-ink);
+  background: none;
+  padding: 0;
+  font-size: 0.84rem;
+}
+
+/* ---------- tags as pills ------------------------------------------------- */
+body a.tag,
+body .cm-hashtag {
+  display: inline-block;
+  padding: 0.16em 0.62em;
+  border: 1px solid color-mix(in srgb, var(--lab-accent) 30%, transparent);
+  border-radius: 999px;
+  background: var(--lab-accent-soft);
+  color: var(--lab-accent);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  line-height: 1.5;
+}
+body a.tag:hover { background: var(--lab-accent); color: var(--lab-bg); }
+
+/* ---------- checklists ---------------------------------------------------- */
+body .markdown-preview-view input[type="checkbox"] {
+  width: 1.05em;
+  height: 1.05em;
+  border-radius: 5px;
+  border: 1.5px solid var(--lab-border);
+  margin-right: 0.5em;
+  vertical-align: -0.12em;
+}
+body .markdown-preview-view input[type="checkbox"]:checked {
+  background: var(--lab-accent);
+  border-color: var(--lab-accent);
+}
+body .markdown-preview-view li.task-list-item { list-style: none; margin-left: -1.1rem; }
+body .markdown-preview-view li.task-list-item.is-checked { color: var(--lab-muted); }
+
+/* ---------- blockquote ---------------------------------------------------- */
+body .markdown-preview-view blockquote {
+  margin-inline: 0;
+  padding: 0.15rem 0 0.15rem 1rem;
+  border-left: 2px solid var(--lab-border);
+  color: var(--lab-muted);
+  font-style: normal;
+}
+
+/* ---------- rules, images, mermaid --------------------------------------- */
+body .markdown-preview-view hr {
+  border: 0;
+  height: 1px;
+  margin-block: 2.2rem;
+  background: linear-gradient(90deg, transparent, var(--lab-border), transparent);
+}
+body .markdown-preview-view img { border-radius: var(--lab-radius); }
+body .markdown-preview-view .mermaid { text-align: center; margin-block: 1.4rem; }
+
+/* ---------- frontmatter / properties ------------------------------------- */
+body .metadata-container {
+  font-size: 0.82rem;
+  border: 1px solid var(--lab-border);
+  border-radius: var(--lab-radius);
+  padding: 0.35rem 0.7rem;
+  background: var(--lab-surface);
+}
+body .metadata-property-key { color: var(--lab-muted); }
+
+/* ---------- sidebar / chrome --------------------------------------------- */
+body .workspace-tab-header.is-active { color: var(--lab-accent); }
+body .nav-file-title.is-active { color: var(--lab-accent); font-weight: 650; }
+body .nav-folder-title { font-weight: 600; }
+body ::selection { background: color-mix(in srgb, var(--lab-accent) 30%, transparent); }
+
+/* ==========================================================================
+   HOME HERO
+   ========================================================================== */
+body .vault-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin: 0.4rem 0 1.6rem;
+  padding: clamp(1.6rem, 5vw, 3.2rem);
+  border-radius: 20px;
+  color: #eafcff;
+  background:
+    radial-gradient(120% 160% at 88% 8%, rgba(245, 158, 0, 0.42) 0%, transparent 46%),
+    radial-gradient(90% 130% at 8% 100%, rgba(34, 184, 207, 0.5) 0%, transparent 55%),
+    linear-gradient(135deg, #08282e 0%, #0b3d47 48%, #101a19 100%);
+  border: 1px solid #1d4b53;
+}
+body .vault-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.22;
+  background-image:
+    linear-gradient(#7fe3f0 1px, transparent 1px),
+    linear-gradient(90deg, #7fe3f0 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: radial-gradient(70% 90% at 70% 30%, #000 0%, transparent 78%);
+}
+body .hero-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: #8fe6f2;
+  margin-bottom: 0.7rem;
+}
+body .vault-hero h1 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(1.85rem, 5vw, 3rem);
+  line-height: 1.08;
+  color: #f2feff;
+  letter-spacing: -0.03em;
+}
+body .vault-hero h1::after { display: none; }
+body .hero-sub {
+  max-width: 34rem;
+  margin: 0 0 1.4rem;
+  color: #b9d9de;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+body .hero-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+body .hero-btn {
+  display: inline-block;
+  padding: 0.58rem 1.05rem;
+  border-radius: 999px;
+  background: #22b8cf;
+  color: #04222a !important;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none !important;
+  border: 1px solid transparent;
+}
+body .hero-btn:hover { background: #7fe3f0; }
+body .hero-btn.ghost {
+  background: transparent;
+  color: #d7f6fa !important;
+  border-color: #3d7781;
+}
+body .hero-btn.ghost:hover { background: rgba(127, 227, 240, 0.12); }
+
+/* ==========================================================================
+   CARD GRID  (cssclasses: cards)
+   ========================================================================== */
+.home .markdown-preview-sizer { max-width: 74rem; }
+.cards .markdown-preview-sizer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 0.9rem;
+  align-items: start;
+}
+.cards .markdown-preview-sizer > div {
+  margin: 0 !important;
+  padding: 0.95rem 1.05rem;
+  border: 1px solid var(--lab-border);
+  border-radius: var(--lab-radius);
+  background: var(--lab-surface);
+}
+.cards .markdown-preview-sizer > div:has(.vault-hero) {
+  grid-column: 1 / -1;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.cards .markdown-preview-sizer > div:has(table),
+.cards .markdown-preview-sizer > div:has(h1) { grid-column: 1 / -1; }
+
+/* headings are section labels, not cards */
+.cards .markdown-preview-sizer > div:has(> h2) {
+  grid-column: 1 / -1;
+  padding: 0;
+  border: 0;
+  background: none;
+  margin-top: 0.6rem !important;
+}
+.cards .markdown-preview-sizer > div > h2 { margin: 0; }
+
+/* a callout is already a card */
+.cards .markdown-preview-sizer > div:has(> .callout),
+.cards .markdown-preview-sizer > div.callout {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.cards .markdown-preview-sizer > div.callout { padding: 0.95rem 1.05rem; }
+
+.cards .markdown-preview-sizer > div:hover { border-color: color-mix(in srgb, var(--lab-accent) 45%, var(--lab-border)); }
+.cards .markdown-preview-sizer > div:has(> h2):hover,
+.cards .markdown-preview-sizer > div:has(> .callout):hover { border-color: transparent; }
+
+/* card lists become compact link stacks */
+.cards .markdown-preview-sizer > div:has(> ul) { background: var(--lab-surface-2); }
+.cards .markdown-preview-sizer > div > ul { margin: 0; padding-left: 1.1rem; }
+
+/* palette swatches */
+body .palette table td:first-child { font-family: var(--font-monospace); }
+
+/* ==========================================================================
+   MOBILE
+   ========================================================================== */
+@media (max-width: 700px) {
+  body .markdown-preview-view { padding-inline: 1rem; }
+  body .markdown-preview-view h1 { font-size: 1.7rem; }
+  .cards .markdown-preview-sizer { grid-template-columns: 1fr; }
+  body .vault-hero { padding: 1.4rem; border-radius: 16px; }
+}
+
+/* ==========================================================================
+   PROJECT NOTE
+   ========================================================================== */
+.project-note.markdown-preview-view { --file-line-width: 52rem; }
+body .project-note .callout[data-callout="warning"] { border-left-width: 4px; }
+body .project-note pre { background: #0b1113; }
+.theme-light .project-note pre { background: #eef3f4; }

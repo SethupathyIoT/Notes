@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+<title id="title">Capacitor electric field and RC charging curve</title><desc id="desc">A charged parallel-plate capacitor stores energy in an electric field; a resistor-capacitor circuit charges exponentially toward the supply voltage.</desc>
+<rect width="1000" height="420" rx="22" fill="#f6f8fc"/>
+<text x="32" y="44" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#14243a">A capacitor stores energy in an electric field</text>
+<rect x="35" y="78" width="430" height="300" rx="18" fill="#fff" stroke="#cbd5e1"/>
+<text x="250" y="112" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#334155">Charged parallel plates</text>
+<rect x="145" y="150" width="24" height="150" rx="5" fill="#2563eb"/><rect x="325" y="150" width="24" height="150" rx="5" fill="#ea580c"/>
+<g font-family="Arial" font-size="20" font-weight="700"><text x="118" y="178" fill="#1d4ed8">−</text><text x="118" y="214" fill="#1d4ed8">−</text><text x="118" y="250" fill="#1d4ed8">−</text><text x="118" y="286" fill="#1d4ed8">−</text><text x="354" y="178" fill="#c2410c">+</text><text x="354" y="214" fill="#c2410c">+</text><text x="354" y="250" fill="#c2410c">+</text><text x="354" y="286" fill="#c2410c">+</text></g>
+<g stroke="#7c3aed" stroke-width="3"><path d="M195 180 H292 M195 225 H292 M195 270 H292"/></g><g fill="#7c3aed"><path d="M292 180 l-10 -6 v12 z M292 225 l-10 -6 v12 z M292 270 l-10 -6 v12 z"/></g>
+<text x="240" y="330" text-anchor="middle" font-family="Arial" font-size="16" fill="#475569">electric field E</text><text x="250" y="358" text-anchor="middle" font-family="Arial" font-size="15" fill="#475569">energy = ½ C V²</text>
+<rect x="500" y="78" width="465" height="300" rx="18" fill="#fff" stroke="#cbd5e1"/>
+<text x="730" y="112" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#334155">RC charging: capacitor voltage</text>
+<path d="M570 315 V150 M570 315 H920" fill="none" stroke="#64748b" stroke-width="2"/>
+<path d="M570 168 H920 M570 315 H920" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="545" y="174" font-family="Arial" font-size="14" fill="#475569">V</text><text x="905" y="340" font-family="Arial" font-size="14" fill="#475569">time</text>
+<path d="M580 308 C630 305 645 275 680 240 C720 199 770 180 820 174 C860 169 890 168 920 168" fill="none" stroke="#0f766e" stroke-width="5"/>
+<path d="M700 314 V168" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="700" cy="225" r="6" fill="#f59e0b"/>
+<text x="714" y="218" font-family="Arial" font-size="15" fill="#92400e">1τ: about 63%</text>
+<text x="730" y="361" text-anchor="middle" font-family="Arial" font-size="15" fill="#475569">τ = RC; after about 5τ, nearly fully charged</text>
+</svg>

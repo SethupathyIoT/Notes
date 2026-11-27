@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-labelledby="title desc">
+  <title id="title">Two-resistor voltage divider</title>
+  <desc id="desc">R1 connects input voltage to an output node; R2 connects the output node to ground.</desc>
+  <rect width="900" height="350" rx="20" fill="#f8fafc"/>
+  <g fill="none" stroke="#0f172a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M200 80v30m-30 0h60l-30 30 30 30-30 30 30 30h-60l30 30v35m0-205h390m0 0h120m-120 0v30m-30 0h60l-30 30 30 30-30 30 30 30h-60l30 30v30m-30 30h60m-50 12h40m-30 12h20"/>
+  </g>
+  <circle cx="590" cy="80" r="8" fill="#0f172a"/>
+  <g fill="#0f172a" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="200" y="55" font-size="22">Vᵢₙ</text>
+    <text x="250" y="170" font-size="20">R₁</text>
+    <text x="250" y="263" font-size="20">R₂</text>
+    <text x="675" y="72" font-size="22">Vₒᵤₜ</text>
+    <text x="450" y="35" font-size="26" font-weight="700">Voltage divider</text>
+    <text x="450" y="330" font-size="19">Vₒᵤₜ = Vᵢₙ × R₂ / (R₁ + R₂) · unloaded ideal case</text>
+  </g>
+</svg>

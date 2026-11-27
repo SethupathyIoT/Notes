@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="400" viewBox="0 0 620 400" font-family="Arial, Helvetica, sans-serif">
+  <rect width="620" height="400" fill="#ffffff"/>
+  <text x="20" y="28" font-size="18" font-weight="bold" fill="#222">Two ways to wire an LED to a pin</text>
+
+  <!-- Circuit A: source (active high) -->
+  <text x="150" y="58" font-size="15" font-weight="bold" text-anchor="middle" fill="#1e88e5">Source (active high)</text>
+  <rect x="90" y="70" width="120" height="36" rx="6" fill="#e3f2fd" stroke="#1e88e5" stroke-width="2"/>
+  <text x="150" y="93" font-size="14" text-anchor="middle" fill="#222">MCU pin</text>
+  <g stroke="#222" stroke-width="2" fill="none">
+    <line x1="150" y1="106" x2="150" y2="130"/>
+    <rect x="138" y="130" width="24" height="56" fill="#ffffff"/>
+    <line x1="150" y1="186" x2="150" y2="212"/>
+    <polygon points="130,212 170,212 150,242" fill="#ffcdd2" stroke="#e53935"/>
+    <line x1="130" y1="242" x2="170" y2="242" stroke="#e53935"/>
+    <line x1="176" y1="222" x2="192" y2="210" stroke="#e53935"/>
+    <line x1="176" y1="234" x2="192" y2="222" stroke="#e53935"/>
+    <line x1="150" y1="242" x2="150" y2="276"/>
+    <line x1="126" y1="276" x2="174" y2="276"/>
+    <line x1="134" y1="284" x2="166" y2="284"/>
+    <line x1="142" y1="292" x2="158" y2="292"/>
+  </g>
+  <text x="172" y="163" font-size="13" fill="#222">330 Ω</text>
+  <text x="196" y="232" font-size="13" fill="#222">LED</text>
+  <text x="182" y="290" font-size="13" fill="#222">GND</text>
+  <text x="150" y="322" font-size="14" text-anchor="middle" fill="#222">pin = 1  →  LED ON</text>
+
+  <!-- Circuit B: sink (active low) -->
+  <text x="450" y="58" font-size="15" font-weight="bold" text-anchor="middle" fill="#43a047">Sink (active low)</text>
+  <g stroke="#222" stroke-width="2" fill="none">
+    <line x1="424" y1="78" x2="476" y2="78"/>
+    <line x1="450" y1="78" x2="450" y2="100"/>
+    <rect x="438" y="100" width="24" height="56" fill="#ffffff"/>
+    <line x1="450" y1="156" x2="450" y2="182"/>
+    <polygon points="430,182 470,182 450,212" fill="#ffcdd2" stroke="#e53935"/>
+    <line x1="430" y1="212" x2="470" y2="212" stroke="#e53935"/>
+    <line x1="476" y1="192" x2="492" y2="180" stroke="#e53935"/>
+    <line x1="476" y1="204" x2="492" y2="192" stroke="#e53935"/>
+    <line x1="450" y1="212" x2="450" y2="244"/>
+  </g>
+  <text x="486" y="83" font-size="13" fill="#222">VCC</text>
+  <text x="472" y="133" font-size="13" fill="#222">330 Ω</text>
+  <text x="496" y="202" font-size="13" fill="#222">LED</text>
+  <rect x="390" y="244" width="120" height="36" rx="6" fill="#e8f5e9" stroke="#43a047" stroke-width="2"/>
+  <text x="450" y="267" font-size="14" text-anchor="middle" fill="#222">MCU pin</text>
+  <text x="450" y="322" font-size="14" text-anchor="middle" fill="#222">pin = 0  →  LED ON</text>
+
+  <text x="20" y="356" font-size="13" fill="#444">Resistor: R = (Vsupply - V_LED) / I_LED. Example: (5 V - 2 V) / 10 mA = 300 Ω, so use 330 Ω.</text>
+  <text x="20" y="376" font-size="13" fill="#444">8051 port pins sink much more current than they source, so sink wiring is the safe choice there.</text>
+  <text x="20" y="394" font-size="13" fill="#444">On 3.3 V boards (STM32, Pico, ESP32) keep each pin to a few mA, or use a transistor.</text>
+</svg>

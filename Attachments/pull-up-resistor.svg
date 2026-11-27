@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-labelledby="title desc">
+  <title id="title">Pull-up resistor input circuit</title>
+  <desc id="desc">A resistor pulls a signal to VCC; a normally open switch pulls the signal to ground when pressed.</desc>
+  <rect width="900" height="350" rx="20" fill="#f8fafc"/>
+  <g fill="none" stroke="#0f172a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M250 55v40m-30 0h60l-30 30v35m0 0h240m0 0h105m0 0v45m-18 0h36m-18 0 45-38m-45 38v52h-415V55"/>
+    <path d="M225 95h50m-42 10h34m-26 10h18"/>
+  </g>
+  <circle cx="520" cy="195" r="8" fill="#0f172a"/>
+  <g fill="#0f172a" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="250" y="38" font-size="22">VCC</text>
+    <text x="310" y="116" font-size="20">Rpull-up</text>
+    <text x="610" y="188" font-size="22">GPIO input</text>
+    <text x="635" y="250" font-size="20">switch</text>
+    <text x="450" y="310" font-size="20">Released: HIGH · pressed: LOW</text>
+    <text x="450" y="38" font-size="26" font-weight="700">Pull-up input</text>
+  </g>
+</svg>

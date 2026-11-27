@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="250" viewBox="0 0 700 250" font-family="Arial, Helvetica, sans-serif">
+  <rect width="700" height="250" fill="#ffffff"/>
+  <text x="20" y="28" font-size="18" font-weight="bold" fill="#222">UART 8N1 frame for the letter 'S' (0x53), LSB first</text>
+
+  <!-- bit cell guides -->
+  <g stroke="#cfd8dc" stroke-width="1" stroke-dasharray="4 4">
+    <line x1="90" y1="55" x2="90" y2="165"/>
+    <line x1="140" y1="55" x2="140" y2="165"/>
+    <line x1="190" y1="55" x2="190" y2="165"/>
+    <line x1="240" y1="55" x2="240" y2="165"/>
+    <line x1="290" y1="55" x2="290" y2="165"/>
+    <line x1="340" y1="55" x2="340" y2="165"/>
+    <line x1="390" y1="55" x2="390" y2="165"/>
+    <line x1="440" y1="55" x2="440" y2="165"/>
+    <line x1="490" y1="55" x2="490" y2="165"/>
+    <line x1="540" y1="55" x2="540" y2="165"/>
+    <line x1="590" y1="55" x2="590" y2="165"/>
+  </g>
+
+  <!-- level labels -->
+  <text x="22" y="80" font-size="14" font-weight="bold" fill="#444">1</text>
+  <text x="22" y="145" font-size="14" font-weight="bold" fill="#444">0</text>
+
+  <!-- waveform: idle 1, start 0, d0..d7 = 1 1 0 0 1 0 1 0, stop 1, idle 1 -->
+  <path d="M 40 75 H 90 V 140 H 140 V 75 H 240 V 140 H 340 V 75 H 390 V 140 H 440 V 75 H 490 V 140 H 540 V 75 H 640"
+        fill="none" stroke="#1e88e5" stroke-width="3"/>
+
+  <!-- bit values -->
+  <g font-size="14" font-weight="bold" fill="#1e88e5" text-anchor="middle">
+    <text x="165" y="65">1</text><text x="215" y="65">1</text><text x="265" y="65">0</text><text x="315" y="65">0</text>
+    <text x="365" y="65">1</text><text x="415" y="65">0</text><text x="465" y="65">1</text><text x="515" y="65">0</text>
+  </g>
+
+  <!-- cell names -->
+  <g font-size="13" fill="#222" text-anchor="middle">
+    <text x="65" y="185">Idle</text>
+    <text x="115" y="185" font-weight="bold" fill="#e53935">Start</text>
+    <text x="165" y="185">D0</text><text x="215" y="185">D1</text><text x="265" y="185">D2</text><text x="315" y="185">D3</text>
+    <text x="365" y="185">D4</text><text x="415" y="185">D5</text><text x="465" y="185">D6</text><text x="515" y="185">D7</text>
+    <text x="565" y="185" font-weight="bold" fill="#43a047">Stop</text>
+    <text x="615" y="185">Idle</text>
+  </g>
+
+  <text x="20" y="215" font-size="13" fill="#444">0x53 = 0101 0011. The UART sends bit 0 first, so the line shows 1 1 0 0 1 0 1 0.</text>
+  <text x="20" y="235" font-size="13" fill="#444">At 9600 baud one bit lasts about 104 us, so one 10-bit frame takes about 1.04 ms.</text>
+</svg>

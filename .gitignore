@@ -1,0 +1,19 @@
+# Device-specific Obsidian workspaces
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+
+# Local cache, trash, and OS files
+.obsidian/cache/
+.trash/
+.DS_Store
+Thumbs.db
+
+# Plugin-local data can contain device settings, API keys, or tokens
+.obsidian/plugins/*/data.json
+
+# Local diagnostic output
+*.log
+
+# Plugin bundled with a credential; keep it local
+.obsidian/plugins/mcp-tools-istefox/

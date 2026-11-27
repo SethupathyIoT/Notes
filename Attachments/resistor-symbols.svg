@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">Resistor schematic symbols</title>
+  <desc id="desc">ANSI zigzag and IEC rectangular resistor symbols, both labeled R1 10 kilo-ohms.</desc>
+  <rect width="900" height="300" rx="20" fill="#f8fafc"/>
+  <g fill="none" stroke="#0f172a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 105h90l25-32 40 64 40-64 40 64 40-64 40 64 25-32h90"/>
+    <path d="M70 220h150m0-32v64h260v-64m0 32h150"/>
+  </g>
+  <g fill="#0f172a" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="45" font-size="26" font-weight="700">Resistor symbols</text>
+    <text x="450" y="177" font-size="22">ANSI / North American</text>
+    <text x="450" y="275" font-size="22">IEC / rectangular</text>
+    <text x="450" y="115" font-size="20">R1 · 10 kΩ</text>
+  </g>
+</svg>

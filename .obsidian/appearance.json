@@ -1,0 +1,15 @@
+{
+  "accentColor": "#f028a7",
+  "theme": "moonstone",
+  "cssTheme": "Soft Paper",
+  "baseFontSize": 17,
+  "interfaceFontFamily": "Inter",
+  "textFontFamily": "Inter",
+  "monospaceFontFamily": "JetBrains Mono",
+  "enabledCssSnippets": [
+    "custom"
+  ],
+  "nativeMenus": false,
+  "showRibbon": true,
+  "baseFontSizeAction": true
+}

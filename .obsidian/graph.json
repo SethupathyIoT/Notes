@@ -1,0 +1,65 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "path:\"01-💻-Embedded-C\"",
+      "color": {
+        "a": 1,
+        "rgb": 947344
+      }
+    },
+    {
+      "query": "path:\"02-🧠-Microcontroller-Architecture\"",
+      "color": {
+        "a": 1,
+        "rgb": 6241732
+      }
+    },
+    {
+      "query": "path:\"03-🔌-Peripherals-and-Protocols\"",
+      "color": {
+        "a": 1,
+        "rgb": 3120708
+      }
+    },
+    {
+      "query": "path:\"04-⏱️-RTOS-and-Firmware\"",
+      "color": {
+        "a": 1,
+        "rgb": 11817737
+      }
+    },
+    {
+      "query": "path:\"05-🚀-IoT-Journey\"",
+      "color": {
+        "a": 1,
+        "rgb": 12723548
+      }
+    },
+    {
+      "query": "path:\"06-📚-Reference\"",
+      "color": {
+        "a": 1,
+        "rgb": 4804695
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": -3,
+  "nodeSizeMultiplier": 0.857640426816992,
+  "lineSizeMultiplier": 1.10821421381115,
+  "collapse-forces": false,
+  "centerStrength": 0.14737265955305,
+  "repelStrength": 2.95550634185625,
+  "linkStrength": 0,
+  "linkDistance": 500,
+  "scale": 0.45050811767578125,
+  "close": false
+}

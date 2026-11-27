@@ -1,0 +1,11 @@
+{
+  "showInlineTitle": true,
+  "alwaysUpdateLinks": true,
+  "showLineNumber": false,
+  "readableLineLength": false,
+  "trashOption": "system",
+  "promptDelete": false,
+  "focusNewTab": false,
+  "attachmentFolderPath": "Attachments",
+  "strictLineBreaks": false
+}

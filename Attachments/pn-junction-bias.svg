@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+<title id="title">Forward and reverse bias of a PN diode</title><desc id="desc">Forward bias connects positive to P and negative to N, narrowing the depletion region. Reverse bias widens it.</desc>
+<rect width="1000" height="460" rx="22" fill="#f6f8fc"/>
+<text x="32" y="48" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#14243a">A diode’s bias changes the junction barrier</text>
+<g font-family="Arial,sans-serif">
+<rect x="28" y="76" width="455" height="350" rx="16" fill="#fff" stroke="#cbd5e1"/>
+<text x="255" y="113" text-anchor="middle" font-size="21" font-weight="700" fill="#14243a">Forward bias: current can flow</text>
+<text x="70" y="178" font-size="20" font-weight="700" fill="#1d4ed8">P</text><text x="410" y="178" font-size="20" font-weight="700" fill="#c2410c">N</text>
+<rect x="90" y="192" width="130" height="105" fill="#dbeafe"/><rect x="220" y="192" width="52" height="105" fill="#e9d5ff"/><rect x="272" y="192" width="130" height="105" fill="#ffedd5"/>
+<text x="246" y="250" text-anchor="middle" font-size="14" fill="#6b21a8">narrow</text><text x="246" y="270" text-anchor="middle" font-size="14" fill="#6b21a8">depletion</text>
+<text x="150" y="324" text-anchor="middle" font-size="16" fill="#475569">positive supply</text><text x="343" y="324" text-anchor="middle" font-size="16" fill="#475569">negative supply</text>
+<text x="146" y="359" text-anchor="middle" font-size="30" font-weight="700" fill="#b91c1c">+</text><text x="346" y="359" text-anchor="middle" font-size="30" font-weight="700" fill="#1d4ed8">−</text>
+<path d="M170 150 H340" stroke="#15803d" stroke-width="4"/><path d="M340 150 l-14 -9 v18 z" fill="#15803d"/><text x="245" y="142" text-anchor="middle" font-size="16" fill="#166534">conventional current</text>
+<rect x="517" y="76" width="455" height="350" rx="16" fill="#fff" stroke="#cbd5e1"/>
+<text x="744" y="113" text-anchor="middle" font-size="21" font-weight="700" fill="#14243a">Reverse bias: current is blocked*</text>
+<text x="560" y="178" font-size="20" font-weight="700" fill="#1d4ed8">P</text><text x="900" y="178" font-size="20" font-weight="700" fill="#c2410c">N</text>
+<rect x="580" y="192" width="90" height="105" fill="#dbeafe"/><rect x="670" y="192" width="142" height="105" fill="#e9d5ff"/><rect x="812" y="192" width="90" height="105" fill="#ffedd5"/>
+<text x="741" y="250" text-anchor="middle" font-size="15" fill="#6b21a8">wide depletion region</text>
+<text x="636" y="324" text-anchor="middle" font-size="16" fill="#475569">negative supply</text><text x="846" y="324" text-anchor="middle" font-size="16" fill="#475569">positive supply</text>
+<text x="636" y="359" text-anchor="middle" font-size="30" font-weight="700" fill="#1d4ed8">−</text><text x="846" y="359" text-anchor="middle" font-size="30" font-weight="700" fill="#b91c1c">+</text>
+</g>
+<text x="40" y="448" font-family="Arial,sans-serif" font-size="15" fill="#475569">*A small leakage current flows in real diodes; excessive reverse voltage can cause breakdown.</text>
+</svg>
