@@ -107,15 +107,15 @@ Give the manufacturer's engineering team the application details: voltage, capac
 
 ## Quick decision table
 
-| Need | Pick |
-|---|---|
-| Decouple an MCU/IC | Follow the IC data sheet and layout guidance; 0.1 µF ceramics are common local bypass parts |
-| Bulk storage after rectifier | Electrolytic |
-| Mains EMI suppression | Correctly certified X/Y safety capacitor selected for its connection and mains rating |
-| Audio coupling or AC motor use | A capacitor specified for that circuit's voltage, current, frequency, and duty; motor-start and motor-run parts are not interchangeable |
-| Switching transient suppression | A designed snubber network with appropriately rated components |
-| High pulse current | Film & foil / pulse capacitor |
-| Tiny backup power | Supercapacitor |
+| Need                            | Pick                                                                                                                                    |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Decouple an MCU/IC              | Follow the IC data sheet and layout guidance; 0.1 µF ceramics are common local bypass parts                                             |
+| Bulk storage after rectifier    | Electrolytic                                                                                                                            |
+| Mains EMI suppression           | Correctly certified X/Y safety capacitor selected for its connection and mains rating                                                   |
+| Audio coupling or AC motor use  | A capacitor specified for that circuit's voltage, current, frequency, and duty; motor-start and motor-run parts are not interchangeable |
+| Switching transient suppression | A designed snubber network with appropriately rated components                                                                          |
+| High pulse current              | Film & foil / pulse capacitor                                                                                                           |
+| Tiny backup power               | Supercapacitor                                                                                                                          |
 
 ## Related notes
 
