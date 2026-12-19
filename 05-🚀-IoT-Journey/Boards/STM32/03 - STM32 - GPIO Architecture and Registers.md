@@ -36,8 +36,8 @@ Each port has its own register block. The CPU does not execute a special GPIO in
 
 ### 2.1 Port base addresses
 
-| Port | Base address |
-|---|---:|
+| Port  | Base address |
+| ----- | -----------: |
 | GPIOA | `0x40020000` |
 | GPIOB | `0x40020400` |
 | GPIOC | `0x40020800` |
@@ -75,18 +75,18 @@ Why this is required: the GPIO peripheral is clock-gated to reduce power. If its
 
 Each GPIO port has ten registers in the STM32F411 reference manual. The offsets below are relative to the port base address.
 
-| Register | Offset | Main purpose |
-|---|---:|---|
-| `GPIOx_MODER` | `0x00` | Select input, output, alternate-function or analog mode |
-| `GPIOx_OTYPER` | `0x04` | Select push-pull or open-drain output |
-| `GPIOx_OSPEEDR` | `0x08` | Select output speed/slew setting |
-| `GPIOx_PUPDR` | `0x0C` | Select no pull, pull-up or pull-down |
-| `GPIOx_IDR` | `0x10` | Read pin input levels |
-| `GPIOx_ODR` | `0x14` | Read/write output latch |
-| `GPIOx_BSRR` | `0x18` | Set or reset individual output bits |
-| `GPIOx_LCKR` | `0x1C` | Lock selected pin configuration |
-| `GPIOx_AFRL` | `0x20` | Select AF for pins 0 to 7 |
-| `GPIOx_AFRH` | `0x24` | Select AF for pins 8 to 15 |
+| Register        | Offset | Main purpose                                            |
+| --------------- | -----: | ------------------------------------------------------- |
+| `GPIOx_MODER`   | `0x00` | Select input, output, alternate-function or analog mode |
+| `GPIOx_OTYPER`  | `0x04` | Select push-pull or open-drain output                   |
+| `GPIOx_OSPEEDR` | `0x08` | Select output speed/slew setting                        |
+| `GPIOx_PUPDR`   | `0x0C` | Select no pull, pull-up or pull-down                    |
+| `GPIOx_IDR`     | `0x10` | Read pin input levels                                   |
+| `GPIOx_ODR`     | `0x14` | Read/write output latch                                 |
+| `GPIOx_BSRR`    | `0x18` | Set or reset individual output bits                     |
+| `GPIOx_LCKR`    | `0x1C` | Lock selected pin configuration                         |
+| `GPIOx_AFRL`    | `0x20` | Select AF for pins 0 to 7                               |
+| `GPIOx_AFRH`    | `0x24` | Select AF for pins 8 to 15                              |
 
 The `x` in GPIOx means the port letter, such as GPIOA or GPIOB.
 
