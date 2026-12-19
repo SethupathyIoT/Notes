@@ -2,6 +2,7 @@
 title: Ohms Law
 tags:
   - electronics
+  - digital-electronics
   - electrical-fundamentals
   - ohms-law
   - circuit-analysis
@@ -18,17 +19,17 @@ related:
 > [!abstract] In one line
 > Ohm's Law describes the proportional relationship between voltage and current in an ohmic component when physical conditions, especially temperature, remain effectively constant: $V = IR$.
 
-## 🖼️ Circuit Diagram: Measuring Ohm's Law
+## Circuit Diagram: Measuring Ohm's Law
 
-![Ohm's Law measurement circuit: ammeter in series and voltmeter in parallel](../../_assets/ohms-law-measurement.svg)
+![Ohm's Law measurement circuit: ammeter in series and voltmeter in parallel](../_assets/ohms-law-measurement.svg)
 
-> [!important] Reading the circuit
+> [!note] Reading the circuit
 > - The **ammeter (A)** is in series, so branch current passes through it.
 > - The **voltmeter (V)** is in parallel across the resistor.
 > - Calculate resistance using $R=V/I$.
 > - Use a low-voltage, current-limited supply for experiments.
 
-## 📘 Textbook connection: resistor networks
+## Textbook Reference: Resistor Networks
 
 The textbook develops Ohm's law into practical circuit analysis: resistor power ratings, parallel networks, series networks, circuit reduction, and multiple voltage dividers.
 
@@ -57,10 +58,10 @@ $$
 > [!warning] Practical design
 > A divider is suitable for signal scaling or biasing only when output loading and source impedance are acceptable. Do not use a simple divider as a power supply for a significant or varying load.
 
-> [!info] Book reference
-> *Practical Electronics for Inventors*, 4th ed., Chapter 2, §2.12, “Ohm's Law and Resistors,” pp. 50–61. The diagram above is an original study illustration.
+> [!note] Book reference
+> *Practical Electronics for Inventors*, 4th ed., Chapter 2, §2.5, “Resistance, Resistivity, Conductivity,” pp. 23–24, and §2.12, “Ohm's Law and Resistors,” pp. 50–61. The diagram above is an original study illustration.
 
-**Contents:** [[#What is Ohms Law?]] · [[#Why do we use it?]] · [[#Main Concepts]] · [[#Practical Example]] · [[#Key Points]] · [[#Interview Questions]] · [[#Quick Revision]] · [[#Source Audit]] · [[#Sources]]
+**Contents:** [[#Circuit Diagram: Measuring Ohm's Law]] · [[#Textbook Reference: Resistor Networks]] · [[#What is Ohms Law?]] · [[#Why do we use it?]] · [[#Main Concepts]] · [[#Common Mistakes]] · [[#Key Points]] · [[#Interview Questions]] · [[#Quick Revision]] · [[#Source Audit]] · [[#Sources]] · [[#Related Notes]]
 
 ---
 
@@ -448,6 +449,16 @@ If the calculated resistance remains approximately constant, the resistor is beh
 > [!warning] Measurement safety
 > Do not measure resistance on a powered circuit. Never place an ammeter directly across a supply. Use a low-voltage isolated source for this learning experiment, and do not experiment on mains circuits.
 
+## Common Mistakes
+
+1. **Using the supply voltage instead of the component voltage:** use the actual voltage drop across the resistor.
+2. **Mixing amperes and milliamperes:** convert units before substituting into equations.
+3. **Treating every component as ohmic:** LEDs and diodes have nonlinear current-voltage characteristics.
+4. **Forgetting resistor power:** calculate dissipation and check derating, working voltage, and temperature.
+5. **Connecting an ammeter in parallel:** an ammeter belongs in series with the branch.
+6. **Measuring resistance on a powered circuit:** remove power and safely discharge capacitors first.
+7. **Assuming a voltage divider can power any load:** load current changes the output voltage; calculate the loaded divider when necessary.
+
 ## Key Points
 
 1. Ohm's Law is $V=IR$ for an ohmic component under effectively constant physical conditions.
@@ -573,7 +584,7 @@ If the calculated resistance remains approximately constant, the resistor is beh
 
 ## Sources
 
-1. Scherz, Paul, and Simon Monk. *Practical Electronics for Inventors*, 4th ed. McGraw-Hill, 2016. Section 2.5, “Resistance, Resistivity, Conductivity,” printed pages 23–24. User-provided textbook PDF.
+1. Scherz, Paul, and Simon Monk. *Practical Electronics for Inventors*, 4th ed. McGraw-Hill, 2016. Chapter 2, §2.5, “Resistance, Resistivity, Conductivity,” printed pages 23–24; §2.12, “Ohm's Law and Resistors,” printed pages 50–61. User-provided textbook PDF.
 2. OpenStax. [University Physics Volume 2, Section 9.4: Ohm's Law](https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law). Accessed 2026-12-19.
 3. OpenStax. [College Physics 2e, Section 20.2: Ohm's Law, Resistance and Simple Circuits](https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits). Accessed 2026-12-19.
 4. OpenStax. [College Physics 2e, Chapter 20 Section Summary](https://openstax.org/books/college-physics-2e/pages/20-section-summary). Accessed 2026-12-19.
