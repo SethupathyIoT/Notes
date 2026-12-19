@@ -21,7 +21,7 @@ Current through a coil creates magnetic flux. When the current changes, the flux
 
 
 
-![[inductor-field.svg|700]]
+![Inductor schematic symbols, magnetic core and circuit applications](../_assets/inductor-symbols-and-circuits.svg)
 
 **Reading the diagram:** current builds magnetic flux around the winding; the induced voltage opposes a change in current.
 

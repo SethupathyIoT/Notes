@@ -17,16 +17,18 @@ related:
 > [!abstract] In one line
 > A **capacitor** stores electrical energy in an electric field between two conductive plates separated by an insulating material called a dielectric.
 
-##  Capacitor circuit diagrams
+## Capacitor Circuit Diagrams
 
-![Capacitor applications: AC coupling, supply decoupling and RC timing](../../_assets/capacitor-circuit-guide.svg)
+![Capacitor applications: AC coupling, supply decoupling and RC timing](../_assets/capacitor-circuit-guide.svg)
+
+![Capacitor schematic symbols: non-polarized, polarized and variable](../_assets/capacitor-symbols.svg)
 
 > [!important] Two placements, two jobs
 > - **Coupling:** capacitor in series with a signal path. It blocks steady DC while allowing changing signal components to pass.
 > - **Decoupling/bypass:** capacitor in parallel between supply and ground. It provides a local path for supply noise and transient current.
 > - **RC timing:** a resistor controls how quickly capacitor voltage changes.
 
-## 🔌 Practical capacitor circuits
+## Practical Capacitor Circuits
 
 ### 1. AC coupling
 

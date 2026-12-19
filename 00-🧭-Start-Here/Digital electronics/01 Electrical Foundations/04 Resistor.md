@@ -18,15 +18,17 @@ related:
 > [!abstract] In one line
 > A **resistor** opposes the flow of electric current. It is used to control current and voltage. Its basic relationship is Ohm's Law: $V = IR$.
 
-##  Practical resistor circuit diagrams
+## Resistor Circuit Diagrams
 
-![Resistor applications: LED current limiting and voltage divider](../../_assets/resistor-circuit-guide.svg)
+![Resistor applications: LED current limiting and voltage divider](../_assets/resistor-circuit-guide.svg)
+
+![Resistor schematic symbols: IEC, ANSI, variable resistor and potentiometer](../_assets/resistor-symbols.svg)
 
 > [!tip] Read the circuits
 > - **LED current limiting:** resistor in series with the LED; calculate $R=(V_S-V_F)/I_{LED}$.
 > - **Voltage divider:** two series resistors create an output at their junction. Measure output across $R_2$.
 
-## 🔧 More practical applications
+## More Practical Applications
 
 ### Pull-up resistor
 

@@ -33,7 +33,7 @@ Electrons occupy allowed energy ranges in a solid. The valence band contains bou
 - Semiconductors have a relatively small gap; temperature, light, or doping can create mobile carriers.
 - Insulators have a much larger gap under ordinary conditions.
 
-![[energy-bands.svg|782]]
+![Conceptual semiconductor energy bands and PN junction structure](../_assets/semiconductor-foundations.svg)
 
 Silicon and germanium are elemental semiconductors. A pure material is intrinsic; adding controlled impurities creates an extrinsic semiconductor.
 
@@ -50,7 +50,7 @@ Joining P and N regions causes carriers to diffuse and recombine near the bounda
 - **Forward bias:** P is driven positive relative to N. The barrier narrows and substantial current can flow after the device's forward characteristic is reached.
 - **Reverse bias:** P is driven negative relative to N. The depletion region widens; only leakage flows until breakdown at sufficient reverse voltage.
 
-![[pn-junction-bias.svg|782]]
+![PN junction, depletion region and semiconductor structure](../_assets/diode-bias.svg)
 
 A diode has an anode and cathode; the band on a common physical diode marks the cathode. Real diodes are not ideal switches: forward voltage depends on current and temperature, reverse leakage exists, and reverse voltage/current have limits. Continue to the dedicated [[09 Diode]] note for symbols, I–V characteristics, rectifiers, Zener and Schottky types, protection circuits, diode logic, calculations, and troubleshooting.
 
@@ -58,7 +58,9 @@ A diode has an anode and cathode; the band on a common physical diode marks the 
 
 An NPN or PNP bipolar junction transistor has emitter, base, and collector. A small base-emitter drive controls a larger collector current within device limits. For switching, the usual target states are cutoff (off) and saturation (on). For amplification, the transistor is biased in its active region.
 
-![[npn-low-side-switch-v2.svg|782]]
+![NPN and PNP transistor schematic symbols](../_assets/bjt-symbols.svg)
+
+![BJT low-side switching circuit](../_assets/bjt-low-side.svg)
 
 When a microcontroller drives a transistor switch, check GPIO voltage/current, base resistor, collector current, saturation voltage, power dissipation, and startup behavior. An inductive load such as a relay coil needs a flyback path to limit the voltage spike when switched off.
 
