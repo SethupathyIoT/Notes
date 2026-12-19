@@ -50,6 +50,8 @@ A level-triggered JK with J=K=1 may toggle repeatedly during a long active level
 
 ![[sequential-feedback.svg|782]]
 
+![Binary counter timing sequence](../_assets/counter-timing.svg)
+
 ## Registers
 
 SISO = serial-in serial-out; SIPO = serial-in parallel-out; PISO = parallel-in serial-out; PIPO = parallel-in parallel-out. Bidirectional shift registers shift left or right under control. Uses include serial conversion, temporary storage, delay, and sequence generation.

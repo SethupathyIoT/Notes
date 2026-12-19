@@ -25,17 +25,23 @@ A combinational circuit has no stored state. After propagation delay, outputs ar
 
 ![[combinational-arithmetic.svg|782]]
 
+![MUX and DEMUX block diagrams](../_assets/mux-demux.svg)
+
 ## Multiplexers and demultiplexers
 
 A MUX selects one of 2^n inputs using n select bits and routes it to one output. A 4:1 MUX has two select bits. It can implement a Boolean function by assigning each data input to 0, 1, or a variable according to the truth table.
 
 A DEMUX routes one data input to one selected output. A decoder converts n address bits to up to 2^n one-hot outputs; with an enable/data input it resembles a DEMUX. A MUX is many-to-one selection; a DEMUX is one-to-many routing.
 
+![Decoder and encoder block diagrams](../_assets/decoder-encoder.svg)
+
 ## Encoders, decoders, comparators
 
 An encoder maps an asserted input line to a binary code. A basic encoder assumes one active input; a priority encoder defines which input wins when several are active and often has a valid output. Keyboard encoders scan keys and usually need switch debouncing.
 
 A comparator reports A>B, A=B, or A<B. Equality can be built by XNORing corresponding bit pairs and ANDing all results. A parity generator/checker uses XOR; parity can detect some errors but cannot correct them.
+
+![Seven-segment display labels](../_assets/seven-segment.svg)
 
 ## Seven-segment displays and ALUs
 

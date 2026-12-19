@@ -1,64 +1,67 @@
 ---
 title: Logic Families and CPU Architecture
-tags: [digital-logic, logic-families, cpu]
+tags: [digital-logic, ttl, cmos, cpu, architecture]
 ---
 
 # Logic Families and CPU Architecture
 
 > [!abstract] At a glance
-> Logic families define electrical compatibility. A CPU combines registers, control, buses, memory access, and an ALU to execute instructions.
+> Existing notes in this file cover TTL/CMOS families and CPU organization. This companion reference adds a practical component-selection checklist and common IC family examples.
 
-> [!warning] Interface check
-> Compare output levels with input thresholds and absolute-maximum ratings before connecting chips.
+**Contents:** [[#Logic IC family map]] · [[#Common logic IC functions]] · [[#Interface checklist]] · [[#Sources]]
 
+---
 
-## Logic families and compatibility
+## Logic IC family map
 
-TTL and CMOS are foundational digital logic families; most current logic ICs use CMOS variants. A family defines supply range, input thresholds, output drive, speed, and power behavior.
+| Family | Meaning | Typical consideration |
+|---|---|---|
+| 74LS | Low-power Schottky TTL | Usually 5 V TTL levels; check exact device |
+| 74HC | High-speed CMOS | Input thresholds depend on supply voltage |
+| 74HCT | CMOS with TTL-compatible input thresholds | Useful when interfacing to TTL outputs |
+| CD4000 | CMOS logic family | Broad supply ranges on many parts, but check exact device |
+| 74LVC | Low-voltage CMOS family | Often suited to 1.8/3.3 V systems; check tolerance and pin compatibility |
+| ECL/PECL | Emitter-coupled logic families | High-speed, specialized supply and termination needs |
 
-Important data-sheet values include VIL(max), VIH(min), VOL(max), VOH(min), supply range, and absolute maximum input voltage. Compare a driver's guaranteed VOH/VOL with the receiving device's VIH/VIL. Same nominal supply does not guarantee compatible logic thresholds.
+Do not treat all devices in a named family as interchangeable. Some have different supply ranges, output drive, thresholds, pinouts, and input tolerance.
 
-**Fan-out** describes the load an output can drive while meeting voltage and timing limits. Input capacitance, wiring, and edge rate matter. Propagation delay changes with load and temperature. Open-drain/open-collector outputs need pull-ups and can share a wired line when designed for it; push-pull outputs actively drive both levels and should not be tied together. Tri-state outputs share a bus only with controlled enables.
+## Common logic IC functions
 
-Approximate CMOS dynamic power is P≈αCV²f, where α is switching activity, C is switched capacitance, V is supply, and f is frequency. Leakage and short-circuit current add power.
+| Function | Example part family / device | Verify |
+|---|---|---|
+| Quad NAND | 74HC00 / 74HCT00 | Input threshold, supply, output drive |
+| Hex inverter | 74HC04 | Output polarity, propagation delay |
+| Quad AND | 74HC08 | Fan-out, loading |
+| Quad OR | 74HC32 | Output current |
+| XOR | 74HC86 | Threshold, propagation delay |
+| D flip-flop | 74HC74 | Clock edge, preset/clear polarity |
+| 8-bit shift register | 74HC595 | Latch and clock timing, output current |
+| 8-bit serial input register | 74HC165 | Load and shift timing |
+| Decade counter | CD4017 / 74HC4017 variant | Reset, clock inhibit, output drive |
+| BCD-to-7-segment driver | CD4511 family | Display type, active polarity, segment current |
+| Binary comparator | 74HC85 | Cascade inputs and output logic |
+| 8-to-1 MUX | 74HC151 | Enable and output polarity |
 
-Interfacing example: a 5 V output may exceed an MCU pin's maximum rating; a 3.3 V output may not meet another chip's HIGH threshold. Use a proper level shifter where required. A resistor divider is not automatically suitable for high-speed or bidirectional buses.
+These are representative examples, not guaranteed substitutes. Manufacturer suffixes and variants matter.
 
-## CPU blocks
+## Interface checklist
 
-A simple CPU contains:
+Before connecting logic ICs:
+1. Confirm the exact supply voltage range.
+2. Check $V_{IH}$ and $V_{IL}$ at that supply voltage.
+3. Check $V_{OH}$ and $V_{OL}$ under the expected load.
+4. Check whether inputs are 5 V tolerant; never infer this from a 3.3 V supply.
+5. Provide a local bypass capacitor near each IC supply pin as recommended by the datasheet.
+6. Avoid floating CMOS inputs; tie unused inputs to a defined logic level.
+7. Check output current and fan-out instead of assuming an output can drive LEDs or relays directly.
+8. Check propagation delay, setup/hold, clock, and reset requirements.
 
-- Program counter: address of next instruction.
-- Instruction register/decoder: stores and interprets instruction.
-- Register file: small, fast operands and results.
-- ALU: arithmetic/logic operations and status flags.
-- Control unit: generates sequencing signals.
-- Buses/interconnect: carry address, data, and control.
-- Memory interface, clock, and reset.
+### TTL and CMOS thresholds
 
-![[cpu-block-diagram.svg|782]]
+“TTL” and “CMOS” are technologies/families, not universal voltage promises. For classic 5 V TTL devices, common guaranteed input regions are LOW up to 0.8 V and HIGH from 2.0 V, but consult the particular datasheet. CMOS thresholds are generally related to supply voltage and device family. 74HCT devices have TTL-compatible input thresholds; 74HC devices generally do not share those same TTL thresholds.
 
-## Fetch–decode–execute
+## Sources
 
-1. Program counter supplies instruction address.
-2. Instruction memory returns an instruction; PC advances or is redirected.
-3. Decoder selects operands and operation.
-4. ALU or another unit executes.
-5. Result is written to a register or memory; control may branch.
-
-A pipelined CPU overlaps stages, improving throughput but requiring hazard handling, forwarding, stalls, or branch prediction.
-
-## Architecture vocabulary
-
-- **ISA:** software-visible instructions, registers, exceptions, and memory behavior.
-- **Microarchitecture:** internal implementation of an ISA.
-- **Von Neumann organization:** instructions and data conceptually share a memory path.
-- **Harvard organization:** separate instruction and data paths; MCUs often use modified variants.
-- **Memory-mapped I/O:** peripheral registers occupy addresses and use load/store access.
-- **Interrupt:** event transfers execution to a handler after saving required state.
-
-A microcontroller combines CPU, memory, and peripherals. Digital logic provides the gates, registers, arithmetic, and control structures beneath software.
-
-## Related study notes
-
-[[Digital Systems and Signals]] · [[Converters Memory and PLDs|Converters, memory, and PLDs]] · [[Sequential Circuits and State Machines]]
+- *Practical Electronics for Inventors*, 4th ed., digital electronics and logic-family sections (user-provided textbook).
+- [Texas Instruments logic guide](https://www.ti.com/logic-circuit/overview.html)
+- [Nexperia logic IC portfolio](https://www.nexperia.com/products/logic)
