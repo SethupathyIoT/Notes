@@ -1,5 +1,6 @@
 ---
-title: "STM32 - EXTI Interrupts"
+title: "05 - STM32 - EXTI Interrupts"
+aliases: ["STM32 - EXTI Interrupts"]
 type: project
 tags: [embedded, stm32, stm32f4, stm32f1, cortex-m4, exti, interrupt, nvic, syscfg, cmsis, hal]
 board: "STM32F411RE Nucleo"

@@ -1,5 +1,6 @@
 ---
-title: "STM32 - Clock, SysTick and Timers"
+title: "02 - STM32 - Clock, SysTick and Timers"
+aliases: ["STM32 - Clock, SysTick and Timers"]
 type: project
 tags: [embedded, stm32, stm32f4, cortex-m4, clock, pll, rcc, systick, timer, delay, cmsis, hal]
 board: "STM32F411RE Nucleo"

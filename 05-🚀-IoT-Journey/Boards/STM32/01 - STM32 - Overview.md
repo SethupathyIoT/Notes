@@ -1,5 +1,6 @@
 ---
-title: "STM32 - Overview"
+title: "01 - STM32 - Overview"
+aliases: ["STM32 - Overview"]
 type: project
 tags: [embedded, stm32, stm32f411, stm32f446, stm32f103, nucleo, blue-pill, cubeide, keil, cmsis, hal]
 board: "STM32F411RE Nucleo"
@@ -21,16 +22,16 @@ cssclasses: [lab-note, project-note]
 
 ### The three boards
 
-| Item | Nucleo-F411RE | Nucleo-F446RE | Blue Pill |
-|---|---|---|---|
-| Chip | STM32F411RE | STM32F446RE | STM32F103C8 |
-| Core | Cortex-M4 with FPU | Cortex-M4 with FPU | Cortex-M3 |
-| Clock in my projects | 16 MHz (no clock code) or 100 MHz (PLL) | 180 MHz | 72 MHz |
-| Flash / RAM | 512 KB / 128 KB | 512 KB / 128 KB | 64 KB / 20 KB |
-| User LED | LD2 = PA5, high = on | LD2 = PA5 | PC13, low = on |
-| User button | B1 = PC13, low when pressed | B1 = PC13 | none (only reset) |
-| Debugger | ST-LINK on the board | ST-LINK on the board | external ST-LINK on the SWD pins |
-| Used for | almost every project | CAN, I2C LCD, I2C board-to-board | CAN, SPI master, EXTI, RS-485, LED |
+| Item                 | Nucleo-F411RE                           | Nucleo-F446RE                    | Blue Pill                          |
+| -------------------- | --------------------------------------- | -------------------------------- | ---------------------------------- |
+| Chip                 | STM32F411RE                             | STM32F446RE                      | STM32F103C8                        |
+| Core                 | Cortex-M4 with FPU                      | Cortex-M4 with FPU               | Cortex-M3                          |
+| Clock in my projects | 16 MHz (no clock code) or 100 MHz (PLL) | 180 MHz                          | 72 MHz                             |
+| Flash / RAM          | 512 KB / 128 KB                         | 512 KB / 128 KB                  | 64 KB / 20 KB                      |
+| User LED             | LD2 = PA5, high = on                    | LD2 = PA5                        | PC13, low = on                     |
+| User button          | B1 = PC13, low when pressed             | B1 = PC13                        | none (only reset)                  |
+| Debugger             | ST-LINK on the board                    | ST-LINK on the board             | external ST-LINK on the SWD pins   |
+| Used for             | almost every project                    | CAN, I2C LCD, I2C board-to-board | CAN, SPI master, EXTI, RS-485, LED |
 
 Some words used in all STM32 notes:
 
@@ -247,3 +248,18 @@ flowchart LR
 - [[Memory Map and Buses]], [[Clock System]], [[Flash, SRAM and EEPROM]], [[Memory-Mapped IO]]
 - [[HAL vs LL vs Bare-Metal]], [[Writing a Peripheral Driver]], [[Toolchains and IDEs]], [[Compilation Process]]
 - [[3. Peripherals and Communication Protocols]], [[5. Debugging and Tools]], [[Datasheets and Books]], [[0.Embedded C Index]]
+
+
+## Recommended learning order
+
+Follow these notes in sequence. Each note prepares you for the next one.
+
+1. [[02 - STM32 - Clock, SysTick and Timers]] — understand RCC, HSI/HSE, PLL, bus clocks and basic timing first.
+2. [[03 - STM32 - GPIO Architecture and Registers]] — learn the GPIO hardware, all ten registers, pin modes and electrical behaviour.
+3. [[04 - STM32 - Bare-Metal GPIO]] — practise configuring pins, blinking LEDs, reading buttons and writing register-level code.
+4. [[05 - STM32 - EXTI Interrupts]] — build on GPIO input and learn SYSCFG, EXTI, NVIC, edge detection and interrupt handlers.
+
+Start with this overview to identify your exact STM32 board, pinout, tools and clock configuration. Then follow steps 1 to 4 above.
+
+> [!tip] Learning rule
+> Do not just read the code. For each topic, explain what each register does, predict the pin behaviour, build it on the Nucleo-F411RE, and verify the result with the oscilloscope or debugger.

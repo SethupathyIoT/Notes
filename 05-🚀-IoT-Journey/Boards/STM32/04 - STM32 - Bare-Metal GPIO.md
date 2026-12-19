@@ -1,5 +1,6 @@
 ---
-title: "STM32 - Bare-Metal GPIO"
+title: "04 - STM32 - Bare-Metal GPIO"
+aliases: ["STM32 - Bare-Metal GPIO"]
 type: project
 tags: [embedded, stm32, stm32f4, cortex-m4, gpio, bare-metal, cmsis, nucleo, hal]
 board: "STM32F411RE Nucleo"
@@ -355,3 +356,8 @@ Path: `Embedded/STM32/Github/Code/LCD_16X2/Core/Src/main.c`
 - [[Digital Electronics for Firmware]]
 - [[STM32 - Overview]]
 - [[0.Embedded C Index]], [[00 - IoT Journey Index]]
+
+
+## Full GPIO theory and register reference
+
+For the complete STM32F411 GPIO architecture, all ten GPIO registers, input/output configuration sequences, push-pull vs open-drain, pull resistors, alternate functions, electrical limits, worked examples and interview revision, see [[STM32 - GPIO Architecture and Registers]].
