@@ -18,6 +18,48 @@ related:
 > [!abstract] In one line
 > Ohm's Law describes the proportional relationship between voltage and current in an ohmic component when physical conditions, especially temperature, remain effectively constant: $V = IR$.
 
+## 🖼️ Circuit Diagram: Measuring Ohm's Law
+
+![Ohm's Law measurement circuit: ammeter in series and voltmeter in parallel](../../_assets/ohms-law-measurement.svg)
+
+> [!important] Reading the circuit
+> - The **ammeter (A)** is in series, so branch current passes through it.
+> - The **voltmeter (V)** is in parallel across the resistor.
+> - Calculate resistance using $R=V/I$.
+> - Use a low-voltage, current-limited supply for experiments.
+
+## 📘 Textbook connection: resistor networks
+
+The textbook develops Ohm's law into practical circuit analysis: resistor power ratings, parallel networks, series networks, circuit reduction, and multiple voltage dividers.
+
+### Voltage-divider circuit
+
+For two series resistors connected across an input supply, the output is measured across the lower resistor:
+
+$$
+V_{out}=V_{in}\frac{R_2}{R_1+R_2}
+$$
+
+> [!example] Divider calculation
+> Let $V_{in}=12\,V$, $R_1=2\,k\Omega$, and $R_2=1\,k\Omega$.
+>
+> $V_{out}=12\times\frac{1}{2+1}=4\,V$.
+>
+> This is the unloaded ideal result. A load changes the effective lower resistance and therefore changes $V_{out}$.
+
+### Resistor network rules
+
+- **Series:** same current through each resistor; $R_T=R_1+R_2+\cdots$.
+- **Parallel:** same voltage across each branch; reciprocal resistances add.
+- **Power rating:** check derating, maximum working voltage, pulse rating, and ambient temperature.
+- **Circuit reduction:** simplify series and parallel groups before calculating total current and branch values.
+
+> [!warning] Practical design
+> A divider is suitable for signal scaling or biasing only when output loading and source impedance are acceptable. Do not use a simple divider as a power supply for a significant or varying load.
+
+> [!info] Book reference
+> *Practical Electronics for Inventors*, 4th ed., Chapter 2, §2.12, “Ohm's Law and Resistors,” pp. 50–61. The diagram above is an original study illustration.
+
 **Contents:** [[#What is Ohms Law?]] · [[#Why do we use it?]] · [[#Main Concepts]] · [[#Practical Example]] · [[#Key Points]] · [[#Interview Questions]] · [[#Quick Revision]] · [[#Source Audit]] · [[#Sources]]
 
 ---

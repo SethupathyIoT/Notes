@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<rect width="1200" height="650" rx="28" fill="#101827"/><text x="60" y="72" fill="#f8fafc" font-family="Arial,sans-serif" font-size="34" font-weight="bold">RESISTOR CIRCUITS | Ohm's Law in practice</text>
+<text x="70" y="145" class="accent">1. LED current limiting</text>
+<path class="wire" d="M90 230 H220 M220 230 l18 -22 l26 44 l26 -44 l26 44 l26 -44 l26 22 H420 M420 230 H500 M500 230 V185 M500 185 l-22 -22 M500 185 l22 -22 M500 230 V270 M500 270 l-22 22 M500 270 l22 22 M500 230 H650"/>
+<rect x="220" y="200" width="150" height="60" rx="8" class="part"/><text x="295" y="238" text-anchor="middle" class="label">R</text>
+<circle cx="500" cy="230" r="6" fill="#fbbf24"/><text x="90" y="205" class="label">+5 V</text><text x="460" y="330" class="label">LED</text><text x="650" y="238" class="label">GND</text>
+<text x="90" y="390" class="small">R = (VS − VF) / ILED</text><text x="90" y="425" class="small">Example: (5 V − 2 V) / 10 mA = 300 Ω → choose 330 Ω</text>
+<text x="70" y="510" class="accent">2. Voltage divider</text>
+<path class="wire" d="M780 170 V205 M780 205 H900 M900 205 V250 M900 250 V285 M900 285 H780 M780 285 V320 M780 320 H900 M900 320 V365 M900 365 H780 M780 365 V410"/>
+<rect x="860" y="205" width="80" height="80" rx="8" class="part"/><rect x="860" y="320" width="80" height="80" rx="8" class="part"/>
+<text x="900" y="253" text-anchor="middle" class="label">R1</text><text x="900" y="368" text-anchor="middle" class="label">R2</text>
+<path class="wire" d="M780 285 H1030"/><circle cx="1030" cy="285" r="8" fill="#fbbf24"/><text x="1045" y="293" class="label">Vout</text>
+<text x="780" y="150" class="label">Vin</text><text x="780" y="455" class="label">GND</text><text x="70" y="580" class="small">Vout = Vin × R2 / (R1 + R2)  •  A connected load changes the divider output.</text>
+<style>text{font-family:Arial,sans-serif}.wire{stroke:#e2e8f0;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}.part{stroke:#38bdf8;stroke-width:5;fill:#172554}.label{fill:#f8fafc;font-size:25px}.small{fill:#cbd5e1;font-size:20px}.accent{fill:#fbbf24;font-size:23px;font-weight:bold}</style></svg>

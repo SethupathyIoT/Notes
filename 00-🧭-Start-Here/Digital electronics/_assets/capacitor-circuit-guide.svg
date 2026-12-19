@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<rect width="1200" height="650" rx="28" fill="#101827"/><text x="60" y="72" fill="#f8fafc" font-family="Arial,sans-serif" font-size="34" font-weight="bold">CAPACITOR CIRCUITS | Coupling, decoupling and timing</text>
+<text x="65" y="145" class="accent">1. AC coupling: capacitor in series with signal</text>
+<path class="wire" d="M80 230 H300 M300 190 V270 M340 190 V270 M340 230 H570"/>
+<path class="wire" d="M300 230 H300 M340 230 H340"/>
+<text x="80" y="205" class="label">Signal in</text><text x="295" y="310" class="label">C</text><text x="470" y="205" class="label">Signal out</text><text x="80" y="355" class="small">Blocks steady DC; passes changing signal components.</text>
+<text x="650" y="145" class="accent">2. Supply decoupling: capacitor in parallel</text>
+<path class="wire" d="M700 210 H1080 M700 410 H1080 M790 210 V275 M790 345 V410"/>
+<path class="wire" d="M760 275 H820 M760 345 H820"/>
+<rect x="920" y="260" width="115" height="100" rx="10" class="part"/><text x="978" y="320" text-anchor="middle" class="label">IC</text>
+<path class="wire" d="M978 260 V210 M978 360 V410"/>
+<text x="700" y="190" class="label">VCC</text><text x="700" y="450" class="label">GND</text><text x="740" y="315" class="label">C</text>
+<text x="650" y="500" class="small">Place close to IC supply and ground pins; keep connections short.</text>
+<text x="65" y="545" class="accent">3. RC timing</text><text x="65" y="590" class="small">Supply → R → capacitor node; capacitor from node to GND. τ = R × C.</text>
+<style>text{font-family:Arial,sans-serif}.wire{stroke:#e2e8f0;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}.part{stroke:#38bdf8;stroke-width:5;fill:#172554}.label{fill:#f8fafc;font-size:25px}.small{fill:#cbd5e1;font-size:20px}.accent{fill:#fbbf24;font-size:23px;font-weight:bold}</style></svg>
