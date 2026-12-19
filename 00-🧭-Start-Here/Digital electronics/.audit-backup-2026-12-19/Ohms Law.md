@@ -9,7 +9,7 @@ created: 2026-12-19
 type: concept-note
 related:
   - "[[Resistor]]"
-  - "[[Digital Systems and Signals]]"
+  - "[[20 Digital Systems and Signals]]"
   - "[[Capacitor]]"
 ---
 
@@ -541,5 +541,5 @@ If the calculated resistance remains approximately constant, the resistor is beh
 ## Related Notes
 
 - [[Resistor]]
-- [[Digital Systems and Signals]]
+- [[20 Digital Systems and Signals]]
 - [[Capacitor]]

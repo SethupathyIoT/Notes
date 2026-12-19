@@ -3,7 +3,7 @@
     {
       "id": "n1",
       "type": "file",
-      "file": "Digital Electronics Index.md",
+      "file": "00 00 Digital Electronics Index.md",
       "x": 0,
       "y": 0,
       "width": 380,
@@ -12,7 +12,7 @@
     {
       "id": "n2",
       "type": "file",
-      "file": "01 Fundamentals/Digital Systems and Signals.md",
+      "file": "01 Fundamentals/20 20 Digital Systems and Signals.md",
       "x": -500,
       "y": -250,
       "width": 300,
@@ -21,7 +21,7 @@
     {
       "id": "n3",
       "type": "file",
-      "file": "01 Fundamentals/Number Systems and Binary Codes.md",
+      "file": "01 Fundamentals/21 21 Number Systems and Binary Codes.md",
       "x": -150,
       "y": -250,
       "width": 300,
@@ -30,7 +30,7 @@
     {
       "id": "n4",
       "type": "file",
-      "file": "02 Logic Design/Boolean Algebra and Logic Gates.md",
+      "file": "02 Logic Design/23 23 Boolean Algebra and Logic Gates.md",
       "x": -500,
       "y": 50,
       "width": 300,
@@ -39,7 +39,7 @@
     {
       "id": "n5",
       "type": "file",
-      "file": "02 Logic Design/Combinational Logic.md",
+      "file": "02 Logic Design/25 25 Combinational Logic.md",
       "x": -150,
       "y": 300,
       "width": 300,
@@ -48,7 +48,7 @@
     {
       "id": "n6",
       "type": "file",
-      "file": "03 Sequential Logic/Sequential Circuits and State Machines.md",
+      "file": "03 Sequential Logic/30 30 Sequential Circuits and State Machines.md",
       "x": 200,
       "y": 300,
       "width": 340,
@@ -57,7 +57,7 @@
     {
       "id": "n7",
       "type": "file",
-      "file": "04 System Architecture/Logic Families and CPU Architecture.md",
+      "file": "04 System Architecture/32 32 Logic Families and CPU Architecture.md",
       "x": 600,
       "y": 300,
       "width": 340,
@@ -66,7 +66,7 @@
     {
       "id": "n8",
       "type": "file",
-      "file": "05 Components/Diode.md",
+      "file": "05 Components/08 08 Diode.md",
       "x": 600,
       "y": -200,
       "width": 300,
@@ -75,7 +75,7 @@
     {
       "id": "n9",
       "type": "file",
-      "file": "05 Components/BJT Transistor.md",
+      "file": "05 Components/10 10 BJT Transistor.md",
       "x": 950,
       "y": -200,
       "width": 300,
@@ -84,7 +84,7 @@
     {
       "id": "n10",
       "type": "file",
-      "file": "05 Components/MOSFET.md",
+      "file": "05 Components/11 11 MOSFET.md",
       "x": 950,
       "y": 50,
       "width": 300,
@@ -93,7 +93,7 @@
     {
       "id": "n11",
       "type": "file",
-      "file": "05 Components/Power, Regulators and Protection.md",
+      "file": "05 Components/17 17 Power, Regulators and Protection.md",
       "x": 950,
       "y": 300,
       "width": 340,
@@ -102,7 +102,7 @@
     {
       "id": "n12",
       "type": "file",
-      "file": "05 Components/Clock, Timers and Oscillators.md",
+      "file": "05 Components/19 19 Clock, Timers and Oscillators.md",
       "x": 600,
       "y": 550,
       "width": 340,
@@ -111,7 +111,7 @@
     {
       "id": "n13",
       "type": "file",
-      "file": "04 System Architecture/ADC and DAC Fundamentals.md",
+      "file": "04 System Architecture/35 35 ADC and DAC Fundamentals.md",
       "x": 200,
       "y": 550,
       "width": 340,
