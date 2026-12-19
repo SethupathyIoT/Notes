@@ -23,59 +23,63 @@ status: evergreen
 
 ## Learning route
 
-| Stage | Learn | Open |
-|---|---|---|
-| 01 · Foundations | Signals, logic levels, number systems, binary arithmetic, codes | [[01 Fundamentals/Digital Systems and Signals|Signals]] · [[01 Fundamentals/Number Systems and Binary Codes|Number systems]] · [[01 Fundamentals/Code Converters|Code converters]] |
-| 02 · Logic design | Gates, Boolean algebra, minimization, combinational functions | [[02 Logic Design/Boolean Algebra and Logic Gates|Logic gates & Boolean algebra]] · [[02 Logic Design/Logic Minimization|Minimization]] · [[02 Logic Design/Combinational Logic|Combinational logic]] |
-| 03 · Arithmetic | Adders, subtractors and ALU | [[02 Logic Design/Arithmetic Circuits|Arithmetic circuits]] |
-| 04 · Sequential logic | Latches, flip-flops, registers, counters, FSMs | [[03 Sequential Logic/Sequential Circuits and State Machines|Sequential circuits]] · [[03 Sequential Logic/Counters and Shift Registers|Counters & shift registers]] |
-| 05 · System architecture | Logic families, CPU, ADC/DAC, memory, PLDs | [[04 System Architecture/Logic Families and CPU Architecture|Logic families & CPU]] · [[04 System Architecture/ADC and DAC Fundamentals|ADC & DAC]] · [[04 System Architecture/Memory Devices and Programmable Logic|Memory & PLDs]] |
-| 06 · Semiconductor components | Diodes, BJT, MOSFET, JFET and passive parts | [[05 Components/Diode|08 Diode]] · [[05 Components/Diode Types and Applications|Diode types]] · [[05 Components/BJT Transistor|BJT]] · [[05 Components/MOSFET|11 MOSFET]] · [[05 Components/JFET|12 JFET]] |
-| 07 · Hardware interfaces | Switches, displays, timers, power and protection | [[05 Components/Switches Displays and Interface Devices|Switches & displays]] · [[05 Components/Clock, Timers and Oscillators|Clocks & timers]] · [[05 Components/Power, Regulators and Protection|Power & protection]] |
+Follow the folders in this order. The note numbers continue from 03 through 36.
+
+| Folder | Learning category | Number range |
+|---|---|---:|
+| [[01 Electrical Foundations/03 Ohms Law|01 Electrical Foundations]] | Voltage, current, passive components and semiconductor basics | 03–08 |
+| [[02 Semiconductor and Switching/09 Diode|02 Semiconductor and Switching]] | Diodes, transistors, switching and isolation | 09–16 |
+| [[03 Digital Foundations/17 Digital Systems and Signals|03 Digital Foundations]] | Signals, number systems, codes, gates and Boolean simplification | 17–21 |
+| [[04 Combinational Logic/22 Combinational Logic|04 Combinational Logic]] | MUX, decoders, comparators and arithmetic circuits | 22–26 |
+| [[05 Sequential Logic/27 Sequential Circuits and State Machines|05 Sequential Logic]] | Latches, flip-flops, counters and state machines | 27–28 |
+| [[06 System Architecture/29 Logic Families and CPU Architecture|06 System Architecture]] | Logic families, IC selection, ADC/DAC, memory and PLDs | 29–33 |
+| [[07 Hardware Interfaces/34 Switches Displays and Interface Devices|07 Hardware Interfaces]] | Switches, displays, timing, power and protection | 34–36 |
+
+**Learning rule:** Finish one folder's checkpoint in the Study Order before moving to the next folder.
 
 ## Core digital electronics
 
 ### Foundations
-- [[01 Fundamentals/Digital Systems and Signals|Digital systems, analog/digital signals, logic levels, pulse waveforms]]
-- [[01 Fundamentals/Number Systems and Binary Codes|Binary, decimal, octal, hexadecimal, signed arithmetic, complements and codes]]
-- [[01 Fundamentals/Code Converters|BCD, Gray, Excess-3 and code conversion]]
+- [[03 Digital Foundations/17 Digital Systems and Signals|Digital systems, analog/digital signals, logic levels, pulse waveforms]]
+- [[03 Digital Foundations/18 Number Systems and Binary Codes|Binary, decimal, octal, hexadecimal, signed arithmetic, complements and codes]]
+- [[03 Digital Foundations/19 Code Converters|BCD, Gray, Excess-3 and code conversion]]
 
 ### Logic design
-- [[02 Logic Design/Boolean Algebra and Logic Gates|AND, OR, NOT, NAND, NOR, XOR, XNOR, Boolean laws, De Morgan, SOP/POS, diode logic]]
-- [[02 Logic Design/Logic Minimization|Karnaugh maps, don't-care conditions, Quine–McCluskey]]
-- [[02 Logic Design/Combinational Logic|MUX, DEMUX, encoder, decoder, comparator, parity, seven-segment and ALU overview]]
-- [[02 Logic Design/Multiplexers and Demultiplexers|MUX and DEMUX design, truth tables and equations]]
-- [[02 Logic Design/Decoders and Encoders|Decoders, priority encoders and seven-segment decoding]]
-- [[02 Logic Design/Comparators and Parity|Magnitude comparators, parity generation and checking]]
-- [[02 Logic Design/Arithmetic Circuits|Half/full adders, subtractors and arithmetic design]]
+- [[03 Digital Foundations/20 Boolean Algebra and Logic Gates|AND, OR, NOT, NAND, NOR, XOR, XNOR, Boolean laws, De Morgan, SOP/POS, diode logic]]
+- [[03 Digital Foundations/21 Logic Minimization|Karnaugh maps, don't-care conditions, Quine–McCluskey]]
+- [[04 Combinational Logic/22 Combinational Logic|MUX, DEMUX, encoder, decoder, comparator, parity, seven-segment and ALU overview]]
+- [[04 Combinational Logic/23 Multiplexers and Demultiplexers|MUX and DEMUX design, truth tables and equations]]
+- [[04 Combinational Logic/24 Decoders and Encoders|Decoders, priority encoders and seven-segment decoding]]
+- [[04 Combinational Logic/25 Comparators and Parity|Magnitude comparators, parity generation and checking]]
+- [[04 Combinational Logic/26 Arithmetic Circuits|Half/full adders, subtractors and arithmetic design]]
 
 ### Sequential logic
-- [[03 Sequential Logic/Sequential Circuits and State Machines|Latches, SR/D/JK/T flip-flops, timing, registers and FSMs]]
-- [[03 Sequential Logic/Counters and Shift Registers|Ripple/synchronous counters, modulo counters, SISO/SIPO/PISO/PIPO]]
+- [[05 Sequential Logic/27 Sequential Circuits and State Machines|Latches, SR/D/JK/T flip-flops, timing, registers and FSMs]]
+- [[05 Sequential Logic/28 Counters and Shift Registers|Ripple/synchronous counters, modulo counters, SISO/SIPO/PISO/PIPO]]
 
 ### System architecture
-- [[04 System Architecture/Logic Families and CPU Architecture|TTL, CMOS, 74xx families and CPU architecture]]
-- [[04 System Architecture/ADC and DAC Fundamentals|Sampling, quantization, resolution and converter architectures]]
-- [[04 System Architecture/Converters Memory and PLDs|Course overview of converters, memory and programmable logic]]
-- [[04 System Architecture/Memory Devices and Programmable Logic|SRAM, DRAM, ROM, Flash, PLA, PAL, CPLD and FPGA]]
+- [[06 System Architecture/29 Logic Families and CPU Architecture|TTL, CMOS, 74xx families and CPU architecture]]
+- [[06 System Architecture/32 ADC and DAC Fundamentals|Sampling, quantization, resolution and converter architectures]]
+- [[06 System Architecture/31 Converters Memory and PLDs|Course overview of converters, memory and programmable logic]]
+- [[06 System Architecture/33 Memory Devices and Programmable Logic|SRAM, DRAM, ROM, Flash, PLA, PAL, CPLD and FPGA]]
 
 ## Supporting electronics for digital hardware
 
 These subjects are essential for building and interfacing digital circuits, but not all are themselves digital logic blocks.
 
-- [[05 Components/01.Resistor|Resistors]]
-- [[05 Components/02.Capacitor|Capacitors]]
-- [[05 Components/03.Inductors|Inductors]]
-- [[05 Components/04.Semiconductor and Discrete Devices|Semiconductor foundations]]
-- [[05 Components/Diode|PN junction diode and diode circuits]]
-- [[05 Components/Diode Types and Applications|Rectifier, signal, Schottky, Zener, TVS, LED, photodiode and varactor]]
-- [[05 Components/Passive Components Quick Reference|Passive component quick reference]]
-- [[05 Components/BJT Transistor|BJT switching and interfacing]]
-- [[05 Components/MOSFET|MOSFET switching and gate drive]]
-- [[05 Components/JFET|JFET operation and applications]]
-- [[05 Components/Clock, Timers and Oscillators|555 timer, RC, crystal and clock circuits]]
-- [[05 Components/Switches Displays and Interface Devices|Switches, debouncing, LED/LCD/OLED displays, relays, buzzers and optocouplers]]
-- [[05 Components/Power, Regulators and Protection|Linear/LDO/switching regulators, fuses, PTC, TVS and reverse polarity protection]]
+- [[01 Electrical Foundations/04 Resistor|Resistors]]
+- [[01 Electrical Foundations/05 Capacitor|Capacitors]]
+- [[01 Electrical Foundations/06 Inductor|Inductors]]
+- [[01 Electrical Foundations/07 Semiconductor and Discrete Devices|Semiconductor foundations]]
+- [[02 Semiconductor and Switching/09 Diode|PN junction diode and diode circuits]]
+- [[02 Semiconductor and Switching/10 Diode Types and Applications|Rectifier, signal, Schottky, Zener, TVS, LED, photodiode and varactor]]
+- [[01 Electrical Foundations/08 Passive Components Quick Reference|Passive component quick reference]]
+- [[02 Semiconductor and Switching/11 BJT Transistor|BJT switching and interfacing]]
+- [[02 Semiconductor and Switching/12 MOSFET|MOSFET switching and gate drive]]
+- [[02 Semiconductor and Switching/13 JFET|JFET operation and applications]]
+- [[07 Hardware Interfaces/35 Clock, Timers and Oscillators|555 timer, RC, crystal and clock circuits]]
+- [[07 Hardware Interfaces/34 Switches Displays and Interface Devices|Switches, debouncing, LED/LCD/OLED displays, relays, buzzers and optocouplers]]
+- [[07 Hardware Interfaces/36 Power, Regulators and Protection|Linear/LDO/switching regulators, fuses, PTC, TVS and reverse polarity protection]]
 
 ## Common digital IC reference
 
@@ -136,6 +140,6 @@ The primary book reference is the user-provided *Practical Electronics for Inven
 
 ## Related notes
 
-[[02 Course Syllabus]] · [[01 Fundamentals/Digital Systems and Signals]] · [[02 Logic Design/Boolean Algebra and Logic Gates]] · [[02 Logic Design/Combinational Logic]] · [[03 Sequential Logic/Sequential Circuits and State Machines]] · [[05 Components/Diode]] · [[05 Components/BJT Transistor]] · [[05 Components/MOSFET]]
+[[02 Course Syllabus]] · [[03 Digital Foundations/17 Digital Systems and Signals]] · [[03 Digital Foundations/20 Boolean Algebra and Logic Gates]] · [[04 Combinational Logic/22 Combinational Logic]] · [[05 Sequential Logic/27 Sequential Circuits and State Machines]] · [[02 Semiconductor and Switching/09 Diode]] · [[02 Semiconductor and Switching/11 BJT Transistor]] · [[02 Semiconductor and Switching/12 MOSFET]]
 
 ---

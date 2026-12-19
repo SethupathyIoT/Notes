@@ -5,11 +5,11 @@
 
 | Learning stage | Covered by |
 |---|---|
-| Foundations, number systems, conversions, codes | [[01 Fundamentals/Digital Systems and Signals|Signals]] · [[01 Fundamentals/Number Systems and Binary Codes|Numbers & codes]] · [[01 Fundamentals/Code Converters|Converters]] |
-| Gates, Boolean algebra, minimization | [[02 Logic Design/Boolean Algebra and Logic Gates|Logic & gates]] · [[02 Logic Design/Logic Minimization|Minimization]] |
-| Combinational logic and arithmetic | [[02 Logic Design/Combinational Logic|Combinational]] · [[02 Logic Design/Arithmetic Circuits|Arithmetic]] |
-| Sequential logic and flip-flops | [[03 Sequential Logic/Sequential Circuits and State Machines|Sequential design]] |
-| Converters, storage, programmable devices, CPU | [[04 System Architecture/Converters Memory and PLDs|System blocks]] · [[04 System Architecture/Logic Families and CPU Architecture|Families & CPU]] |
+| Foundations, number systems, conversions, codes | [[03 Digital Foundations/17 Digital Systems and Signals|Signals]] · [[03 Digital Foundations/18 Number Systems and Binary Codes|Numbers & codes]] · [[03 Digital Foundations/19 Code Converters|Converters]] |
+| Gates, Boolean algebra, minimization | [[03 Digital Foundations/20 Boolean Algebra and Logic Gates|Logic & gates]] · [[03 Digital Foundations/21 Logic Minimization|Minimization]] |
+| Combinational logic and arithmetic | [[04 Combinational Logic/22 Combinational Logic|Combinational]] · [[04 Combinational Logic/26 Arithmetic Circuits|Arithmetic]] |
+| Sequential logic and flip-flops | [[05 Sequential Logic/27 Sequential Circuits and State Machines|Sequential design]] |
+| Converters, storage, programmable devices, CPU | [[06 System Architecture/31 Converters Memory and PLDs|System blocks]] · [[06 System Architecture/29 Logic Families and CPU Architecture|Families & CPU]] |
 
 
 

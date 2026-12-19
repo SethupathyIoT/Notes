@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path(r"/home/moon/Documents/IoT/Embedded/Notes/Embedded/00-🧭-Start-Here/Digital electronics/_assets/verify_stage_order.py")
+s=p.read_text(encoding="utf-8").replace(r"r'\[\[([^\\]|#]+)'",r"r'\[\[([^\]|#]+)'")
+p.write_text(s,encoding="utf-8")
