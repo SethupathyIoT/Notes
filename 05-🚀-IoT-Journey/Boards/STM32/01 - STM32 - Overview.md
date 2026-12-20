@@ -48,11 +48,11 @@ Some words used in all STM32 notes:
 
 The diagram shows why each peripheral has its clock bit in a different RCC register:
 
-| Bus | Peripherals in my projects | Clock enable register |
-|---|---|---|
-| AHB1 | GPIOA to GPIOE, GPIOH | `RCC->AHB1ENR` |
-| APB1 (max 50 MHz) | TIM2, TIM5, USART2, I2C1, I2C3, SPI2, PWR | `RCC->APB1ENR` |
-| APB2 (max 100 MHz) | TIM1, USART1, ADC1, SPI1, SYSCFG | `RCC->APB2ENR` |
+| Bus                | Peripherals in my projects                | Clock enable register |
+| ------------------ | ----------------------------------------- | --------------------- |
+| AHB1               | GPIOA to GPIOE, GPIOH                     | `RCC->AHB1ENR`        |
+| APB1 (max 50 MHz)  | TIM2, TIM5, USART2, I2C1, I2C3, SPI2, PWR | `RCC->APB1ENR`        |
+| APB2 (max 100 MHz) | TIM1, USART1, ADC1, SPI1, SYSCFG          | `RCC->APB2ENR`        |
 
 ### Nucleo-F411RE pins in my projects
 
