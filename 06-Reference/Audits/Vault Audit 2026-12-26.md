@@ -15,7 +15,7 @@ date: 2026-12-26
 | Metric | 2026-11-17 audit | 2026-12-26 |
 |---|---|---|
 | Markdown notes | 91 | 139 |
-| Words / lines | not recorded | 180,363 / 26,096 |
+| Words / lines | not recorded | 180,386 / 26,099 |
 | Unresolved wikilinks | 496 across 145 targets | 458 across 112 targets |
 | Notes unreachable from Home | not measured | 0 |
 | Enabled plugins not installed | 4 | 0 |

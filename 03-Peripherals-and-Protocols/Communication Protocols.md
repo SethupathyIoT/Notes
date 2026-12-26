@@ -52,7 +52,7 @@ SPI is a family of synchronous serial interfaces rather than one universal, full
 
 The selected device and clock behavior depend on the peripheral and target. `CPOL` describes the clock's idle level; `CPHA` selects which clock edge is used for sampling. Together they define four common modes. Verify the required mode in the target data sheet. The usual numbering is: mode 0 = CPOL 0/CPHA 0, mode 1 = 0/1, mode 2 = 1/0, and mode 3 = 1/1.
 
-![[Attachments/SPI_timing_diagram_wikimedia.svg]]
+![[Attachments/SPI_timing_diagram_wikimedia.svg|1104]]
 
 A conventional SPI exchange shifts data in both directions on each clock, though the application may ignore one direction or send dummy bytes to receive data. SPI itself does not define a common address field, acknowledgement, retry, or error-checking scheme. Some targets support daisy chains; others require independent select lines. Maximum clock rate and allowable wiring length are device and board dependent. Common targets include display controllers, external Flash, SD cards, and ADC/DAC chips.
 
