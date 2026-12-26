@@ -7,18 +7,19 @@ tags:
 created: 2026-12-18
 type: concept-note
 related:
-  - "[[Voltage]]"
-  - "[[Current]]"
-  - "[[Resistance]]"
-  - "[[Ohms Law]]"
-  - "[[RC Circuit]]"
-  - "[[Diode]]"
+  - "[[03 Ohms Law]]"
+  - "[[04 Resistor]]"
+  - "[[05 Capacitor]]"
+  - "[[09 Diode]]"
 ---
 
 # Capacitor
 
 > [!abstract] In one line
 > A **capacitor** stores energy in an electric field; its capacitance is measured in farads, with charge $Q = CV$ and stored energy $E = \frac{1}{2}CV^2$.
+
+> [!note] Companion note
+> This is the longer book-extract version. The vault's working lesson is [[05 Capacitor]]; this page keeps the detailed explanation and page scans.
 
 **Contents:** [[#What is a Capacitor?]] · [[#Why do we use it?]] · [[#Main Concepts]] · [[#Practical Example]] · [[#Key Points]] · [[#Interview Questions]] · [[#Quick Revision]]
 
@@ -639,12 +640,10 @@ flowchart TD
 
 ## Related Notes
 
-- [[Voltage]]
-- [[Current]]
-- [[Resistance]]
-- [[Ohms Law]]
-- [[RC Circuit]]
-- [[Diode]]
+- [[03 Ohms Law]] — voltage, current and resistance
+- [[05 Capacitor]] — the vault lesson
+- [[09 Diode]]
+- [[04 Resistor]]
 
 ## Sources and Verification
 

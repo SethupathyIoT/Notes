@@ -2,7 +2,7 @@
 title: "Master Syllabus"
 type: index
 tags: [index, moc, embedded, c-programming, firmware]
-aliases: [Embedded C Index, 0.Embedded C Index, 0. Embedded C Index, Master Index, Syllabus]
+aliases: [0.Embedded C Index, 0. Embedded C Index, Master Index, Syllabus]
 status: done
 created: 2026-10-31
 difficulty: beginner
@@ -37,16 +37,19 @@ cssclasses: [moc]
 
 | Part | Main file                                      | Topics  | Done  |
 | ---- | ---------------------------------------------- | ------- | ----- |
-| 1    | [[1.C Topics]]                                 | 43      | 1     |
+| 1    | [[1.C Topics]]                                 | 43      | 2     |
 | 2    | [[2. Microcontroller Architecture]]            | 11      | 0     |
 | 3    | [[3. Peripherals and Communication Protocols]] | 17      | 0     |
 | 4    | [[4. RTOS and Scheduling]]                     | 13      | 0     |
 | 5    | [[5. Debugging and Tools]]                     | 13      | 0     |
 | 6    | [[6. Projects and Interview Prep]]             | 9       | 0     |
-|      | **Total**                                      | **106** | **1** |
+|      | **Total**                                      | **106** | **2** |
 
 > [!tip] Suggested path
 > Part 1 first (especially 1.1 to 1.4), then Part 2 → Part 3, then Part 4. Do Parts 5 and 6 alongside everything else.
+
+> [!abstract] Digital electronics foundation
+> If circuits, components and logic gates are new, start with [[00 Digital Electronics Index|Digital Electronics]] and its [[01 Digital Electronics Study Order|study order]]. It is supporting hardware knowledge; the six parts below remain the core firmware track.
 
 ---
 
@@ -63,29 +66,29 @@ Main file: [[1.C Topics]]
   - [x] `sizeof` and platform differences: 8/16/32-bit MCUs
   - [x] Boolean: `_Bool`, `<stdbool.h>`
   - [x] Floating point on MCUs: FPU vs software float, fixed-point alternative, avoid in ISRs
-- [ ] **1.1.2 [[1.2.Type Conversion and Casting]]**
+- [ ] **1.1.2 [[1.2.Type Conversion and Casting]]** ✅
   - [ ] Implicit conversion: integer promotion, usual arithmetic conversions
   - [ ] Signed/unsigned mixing: comparison traps, negative to unsigned
   - [ ] Explicit casts: truncation, sign extension
   - [ ] Pointer casts: `void *`, alignment, strict aliasing
-- [ ] **1.1.3 [[Operators]]**
+- [ ] **1.1.3 [[Operators]]** ✅
   - [ ] Arithmetic, relational, logical: short-circuit evaluation
   - [ ] Assignment, compound assignment, pre/post increment
   - [ ] Ternary, comma, `sizeof`
   - [ ] Precedence and associativity: `==` vs `=`, `&` vs `&&`, bitwise vs comparison
-- [ ] **1.1.4 [[Control Flow]]**
+- [ ] **1.1.4 [[Control Flow]]** ✅
   - [ ] Conditionals: `if/else`, `switch`, fall-through, `default`
   - [ ] Loops: `for`, `while`, `do-while`, the super-loop `while(1)`
   - [ ] Jumps: `break`, `continue`, `goto` for error cleanup, `return`
   - [ ] Polling loops with timeouts: never wait forever on hardware
-- [ ] **1.1.5 [[Functions in C]]**
+- [ ] **1.1.5 [[Functions in C]]** ✅
   - [ ] Declaration vs definition, prototypes, headers
   - [ ] Parameters: by value, by pointer, arrays as parameters, multiple return values
   - [ ] `static` and `inline` functions
   - [ ] Recursion: why it's avoided on MCUs (stack)
   - [ ] Variadic functions and `printf` overhead
   - [ ] Calling convention basics: AAPCS, registers `R0` to `R3` for arguments
-- [ ] **1.1.6 [[Variables, Scope and Lifetime]]**
+- [ ] **1.1.6 [[Variables, Scope and Lifetime]]** ✅
   - [ ] Local, global, block scope
   - [ ] Lifetime: automatic vs static
   - [ ] Default initialization: `.data` / `.bss` vs uninitialized locals
@@ -659,36 +662,31 @@ Main file: [[6. Projects and Interview Prep]]
 
 ---
 
-## Suggested Vault Folder Structure
+## Current Vault Structure
 
 ```
-Embedded C/
-├── 0. Embedded C Index.md          ← this page
-├── 1. C Topics.md                  ← main files
-├── 2. Microcontroller Architecture.md
-├── 3. Peripherals and Communication Protocols.md
-├── 4. RTOS and Scheduling.md
-├── 5. Debugging and Tools.md
-├── 6. Projects and Interview Prep.md
-│
-├── 01 C Topics/                    ← topic notes (sub pages)
-├── 02 Microcontroller Architecture/
-├── 03 Peripherals and Protocols/
-├── 04 RTOS/
-├── 05 Debugging and Tools/
-├── 06 Projects and Interview/
-│
-├── Cheat Sheets/
+Embedded/
+├── Home.md
+├── 00-🧭-Start-Here/            ← path, plan, this index, Digital electronics
+├── 02-🧠-Microcontroller-Architecture/  ← Embedded C and MCU architecture
+├── 03-🔌-Peripherals-and-Protocols/
+├── 04-⏱️-RTOS-and-Firmware/
+├── 05-🚀-IoT-Journey/            ← board tracks and projects
+├── 06-📚-Reference/              ← glossary, book notes, checklists, audits
+├── 07-🎨-Vault-Design/
+├── Attachments/
 ├── Templates/
 │   └── Topic Note Template.md
-└── Attachments/                    ← images, diagrams
+└── Daily Notes/
 ```
+
+The original `Embedded C/` tree above this section was the early plan. The vault now uses the numbered folders shown here; keep new notes in the folder that matches their topic and put images in `Attachments/`.
 
 ---
 
 ## Topic Note Template
 
-Use the same layout for every sub page so the vault stays consistent. Save this as `Templates/Topic Note Template.md`.
+Use the same layout for every sub page so the vault stays consistent. The template is saved as [[Topic Note Template]].
 
 ````markdown
 ---
@@ -723,5 +721,5 @@ created: {{date}}
 
 ## Progress Notes
 
-- **Written so far:** Pointers
-- **Next up:** [[Data Types and Fixed-Width Integers]] → [[Bitwise Operations]] → [[Type Qualifiers: const, volatile, restrict]] → [[Memory-Mapped IO]]
+- **Written so far:** [[1.1.Data Types and Fixed-Width Integers|Data types]] · [[1.2.Type Conversion and Casting|Casts]] · [[1.3.Operators|Operators]] · [[1.4.Control Flow|Control flow]] · [[1.5.Functions in C|Functions]] · [[1.6.Variables, Scope and Lifetime|Scope and lifetime]] · [[Pointers in C - Embedded|Pointers]] · [[00 Digital Electronics Index|Digital Electronics]]
+- **Next up:** [[Bitwise Operations]] → [[Bit-Fields and Register Manipulation]] → [[Memory-Mapped IO]] → [[Type Qualifiers: const, volatile, restrict]]

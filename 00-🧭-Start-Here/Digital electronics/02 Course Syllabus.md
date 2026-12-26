@@ -1,3 +1,11 @@
+---
+title: Digital Electronics Course Syllabus
+type: reference
+tags: [digital-electronics, syllabus, reference]
+status: active
+created: 2026-12-19
+---
+
 # Digital Electronics Course Syllabus
 
 > [!abstract] How to use this page

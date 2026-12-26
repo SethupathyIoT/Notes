@@ -1,5 +1,7 @@
 ---
 title: Diode
+aliases:
+  - Diode
 tags:
   - electronics
   - diode

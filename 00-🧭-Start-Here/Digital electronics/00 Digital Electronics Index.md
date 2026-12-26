@@ -3,6 +3,7 @@ title: Digital Electronics
 aliases:
   - Digital Electronics for Firmware
   - Digital Logic
+  - Digital Electronics
 tags:
   - index
   - electronics

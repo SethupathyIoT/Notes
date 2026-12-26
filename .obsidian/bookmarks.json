@@ -9,8 +9,20 @@
     {
       "type": "file",
       "ctime": 1793431395784,
-      "path": "Programming language/C/1.C Topics.md",
-      "title": "C programing Topics"
+      "path": "02-🧠-Microcontroller-Architecture/01-💻-Embedded-C/1.C Topics.md",
+      "title": "C Topics"
+    },
+    {
+      "type": "file",
+      "ctime": 1793431395784,
+      "path": "00-🧭-Start-Here/Digital electronics/00 Digital Electronics Index.md",
+      "title": "Digital Electronics"
+    },
+    {
+      "type": "file",
+      "ctime": 1793431395784,
+      "path": "06-📚-Reference/Audits/Vault Audit 2026-12-26.md",
+      "title": "Latest Vault Audit"
     }
   ]
 }

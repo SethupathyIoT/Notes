@@ -9,7 +9,7 @@ date: 2026-11-05
 cssclasses: [lab-note]
 ---
 
-# [[RTOS]] + [[FreeRTOS]] — sEOS DEEP + FreeRTOS indexed
+# [[RTOS]] + FreeRTOS — sEOS DEEP + FreeRTOS indexed
 
 Tags: #embedded-systems #rtos #freertos #study-notes
 Sources: Pont Sem6 (sEOS full read) + DAY18/19 (teaching scheduler full read)

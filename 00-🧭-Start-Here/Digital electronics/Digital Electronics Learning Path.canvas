@@ -3,181 +3,183 @@
     {
       "id": "n1",
       "type": "file",
-      "file": "00 00 Digital Electronics Index.md",
-      "x": 0,
-      "y": 0,
-      "width": 380,
-      "height": 220
+      "file": "00-🧭-Start-Here/Digital electronics/00 Digital Electronics Index.md",
+      "x": 100,
+      "y": -420,
+      "width": 440,
+      "height": 260
     },
     {
       "id": "n2",
       "type": "file",
-      "file": "01 Fundamentals/20 20 Digital Systems and Signals.md",
-      "x": -500,
-      "y": -250,
-      "width": 300,
+      "file": "00-🧭-Start-Here/Digital electronics/01 Digital Electronics Study Order.md",
+      "x": -380,
+      "y": -420,
+      "width": 380,
       "height": 180
     },
     {
       "id": "n3",
       "type": "file",
-      "file": "01 Fundamentals/21 21 Number Systems and Binary Codes.md",
-      "x": -150,
-      "y": -250,
-      "width": 300,
-      "height": 180
+      "file": "00-🧭-Start-Here/Digital electronics/01 Electrical Foundations/03 Ohms Law.md",
+      "x": -380,
+      "y": -80,
+      "width": 360,
+      "height": 200
     },
     {
       "id": "n4",
       "type": "file",
-      "file": "02 Logic Design/23 23 Boolean Algebra and Logic Gates.md",
-      "x": -500,
-      "y": 50,
-      "width": 300,
-      "height": 180
+      "file": "00-🧭-Start-Here/Digital electronics/02 Semiconductor and Switching/09 Diode.md",
+      "x": 60,
+      "y": -80,
+      "width": 360,
+      "height": 200
     },
     {
       "id": "n5",
       "type": "file",
-      "file": "02 Logic Design/25 25 Combinational Logic.md",
-      "x": -150,
-      "y": 300,
-      "width": 300,
-      "height": 180
+      "file": "00-🧭-Start-Here/Digital electronics/03 Digital Foundations/17 Digital Systems and Signals.md",
+      "x": 500,
+      "y": -80,
+      "width": 360,
+      "height": 200
     },
     {
       "id": "n6",
       "type": "file",
-      "file": "03 Sequential Logic/30 30 Sequential Circuits and State Machines.md",
-      "x": 200,
-      "y": 300,
-      "width": 340,
-      "height": 180
+      "file": "00-🧭-Start-Here/Digital electronics/04 Combinational Logic/22 Combinational Logic.md",
+      "x": 940,
+      "y": -80,
+      "width": 360,
+      "height": 200
     },
     {
       "id": "n7",
       "type": "file",
-      "file": "04 System Architecture/32 32 Logic Families and CPU Architecture.md",
-      "x": 600,
-      "y": 300,
-      "width": 340,
-      "height": 180
+      "file": "00-🧭-Start-Here/Digital electronics/05 Sequential Logic/27 Sequential Circuits and State Machines.md",
+      "x": -380,
+      "y": 280,
+      "width": 360,
+      "height": 220
     },
     {
       "id": "n8",
       "type": "file",
-      "file": "05 Components/08 08 Diode.md",
-      "x": 600,
-      "y": -200,
-      "width": 300,
-      "height": 180
+      "file": "00-🧭-Start-Here/Digital electronics/06 System Architecture/29 Logic Families and CPU Architecture.md",
+      "x": 60,
+      "y": 280,
+      "width": 360,
+      "height": 220
     },
     {
       "id": "n9",
       "type": "file",
-      "file": "05 Components/10 10 BJT Transistor.md",
-      "x": 950,
-      "y": -200,
-      "width": 300,
-      "height": 180
-    },
-    {
-      "id": "n10",
-      "type": "file",
-      "file": "05 Components/11 11 MOSFET.md",
-      "x": 950,
-      "y": 50,
-      "width": 300,
-      "height": 180
-    },
-    {
-      "id": "n11",
-      "type": "file",
-      "file": "05 Components/17 17 Power, Regulators and Protection.md",
-      "x": 950,
-      "y": 300,
-      "width": 340,
-      "height": 180
-    },
-    {
-      "id": "n12",
-      "type": "file",
-      "file": "05 Components/19 19 Clock, Timers and Oscillators.md",
-      "x": 600,
-      "y": 550,
-      "width": 340,
-      "height": 180
-    },
-    {
-      "id": "n13",
-      "type": "file",
-      "file": "04 System Architecture/35 35 ADC and DAC Fundamentals.md",
-      "x": 200,
-      "y": 550,
-      "width": 340,
-      "height": 180
+      "file": "00-🧭-Start-Here/Digital electronics/07 Hardware Interfaces/34 Switches Displays and Interface Devices.md",
+      "x": 500,
+      "y": 280,
+      "width": 360,
+      "height": 220
     }
   ],
   "edges": [
     {
       "id": "e1",
-      "fromNode": "n1",
-      "toNode": "n2"
+      "fromNode": "n2",
+      "fromSide": "right",
+      "toNode": "n1",
+      "toSide": "left"
     },
     {
       "id": "e2",
       "fromNode": "n1",
-      "toNode": "n3"
+      "fromSide": "left",
+      "toNode": "n3",
+      "toSide": "top"
     },
     {
       "id": "e3",
       "fromNode": "n1",
-      "toNode": "n4"
+      "fromSide": "bottom",
+      "toNode": "n4",
+      "toSide": "top"
     },
     {
       "id": "e4",
       "fromNode": "n1",
-      "toNode": "n5"
+      "fromSide": "bottom",
+      "toNode": "n5",
+      "toSide": "top"
     },
     {
       "id": "e5",
       "fromNode": "n1",
-      "toNode": "n6"
+      "fromSide": "bottom",
+      "toNode": "n6",
+      "toSide": "top"
     },
     {
       "id": "e6",
       "fromNode": "n1",
-      "toNode": "n7"
+      "fromSide": "bottom",
+      "toNode": "n7",
+      "toSide": "top"
     },
     {
       "id": "e7",
       "fromNode": "n1",
-      "toNode": "n8"
+      "fromSide": "bottom",
+      "toNode": "n8",
+      "toSide": "top"
     },
     {
       "id": "e8",
-      "fromNode": "n8",
-      "toNode": "n9"
+      "fromNode": "n1",
+      "fromSide": "bottom",
+      "toNode": "n9",
+      "toSide": "top"
     },
     {
       "id": "e9",
-      "fromNode": "n8",
-      "toNode": "n10"
+      "fromNode": "n3",
+      "fromSide": "right",
+      "toNode": "n4",
+      "toSide": "left"
     },
     {
       "id": "e10",
-      "fromNode": "n10",
-      "toNode": "n11"
+      "fromNode": "n4",
+      "fromSide": "right",
+      "toNode": "n5",
+      "toSide": "left"
     },
     {
       "id": "e11",
-      "fromNode": "n6",
-      "toNode": "n12"
+      "fromNode": "n5",
+      "fromSide": "right",
+      "toNode": "n6",
+      "toSide": "left"
     },
     {
       "id": "e12",
+      "fromNode": "n6",
+      "fromSide": "bottom",
+      "toNode": "n7",
+      "toSide": "top"
+    },
+    {
+      "id": "e13",
       "fromNode": "n7",
-      "toNode": "n13"
+      "fromSide": "right",
+      "toNode": "n8",
+      "toSide": "left"
+    },
+    {
+      "id": "e14",
+      "fromNode": "n8",
+      "fromSide": "right",
+      "toNode": "n9",
+      "toSide": "left"
     }
   ]
 }

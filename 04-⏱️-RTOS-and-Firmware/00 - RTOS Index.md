@@ -27,6 +27,8 @@ Concurrency you can reason about: tasks, priorities, blocking and the cost of be
 - [ ] Tickless idle and low power
 - [ ] Watchdog integration
 - [ ] ISR-to-task hand-off
+- [ ] [[Software Timers]]
+- [ ] [[Book - Hands-On RTOS with Microcontrollers]]
 
 ```mermaid
 flowchart LR

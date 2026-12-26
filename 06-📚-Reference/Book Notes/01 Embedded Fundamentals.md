@@ -9,11 +9,11 @@ date: 2026-11-05
 cssclasses: [lab-note]
 ---
 
-# [[Embedded Systems Fundamentals]] — In Depth
+# Embedded Systems Fundamentals — In Depth
 
 Tags: #embedded-systems #study-notes #fundamentals
 Sources: From Book - Embedded C — Seminar 1 (Pont v1.4a) + DAY1 slides. Full read 2026-09-12.
-Prerequisites: none. Next: [[Digital Electronics]], [[C Programming Fundamentals]].
+Prerequisites: none. Next: [[Digital Electronics]], [[1.C Topics]].
 
 ## 1. Definition (book-derived)
 An embedded system is a computer inside a product that performs one dedicated

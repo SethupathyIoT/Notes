@@ -9,7 +9,7 @@ date: 2026-11-05
 cssclasses: [lab-note]
 ---
 
-# [[Embedded C]] on 8051 (Pont v1.4a) — In Depth
+# Embedded C on 8051 (Pont v1.4a) — In Depth
 
 Tags: #embedded-systems #embedded-c #8051 #study-notes
 Source: From Book - Embedded C — Seminars 1–10. Full 9603-line read 2026-09-12.

@@ -18,12 +18,13 @@ cssclasses: [home, cards]
 </div>
 
 > [!tip] First time here?
-> Read [[Welcome]] and [[03 - Bench Safety]], then open [[Learning-Path]]. Nothing powers up before stage 4.
+> Read [[Welcome]] and [[03 - Bench Safety]], then open [[Learning-Path]]. If circuits are new, start with the [[01 Digital Electronics Study Order|Digital Electronics study order]]. Nothing powers up before stage 4.
 
 ## 🗺️ The path
 
 | Stage | Focus | Enter |
 |---|---|---|
+| 0 · Digital electronics | signals, components, gates, logic | [[00 Digital Electronics Index\|Digital Electronics]] |
 | 1 · Portable C | types, casts, scope, functions | [[1.1.Data Types and Fixed-Width Integers]] |
 | 2 · Bits + memory | masks, registers, endianness | [[1.3.Operators]] |
 | 3 · Architecture | core, map, boot, vectors | [[2. Microcontroller Architecture]] |
@@ -35,6 +36,7 @@ cssclasses: [home, cards]
 
 ```mermaid
 flowchart LR
+    A0[🔌 Digital electronics] -.-> A[💻 C]
     A[💻 C] --> B[🔢 Bits] --> C[🧠 Core] --> D[⚡ GPIO] --> E[🔌 Buses] --> F[⏱️ RTOS] --> G[🚀 Ship]
     classDef hot fill:#0e7490,color:#fff,stroke:#0e7490
     class A hot
@@ -62,7 +64,7 @@ flowchart LR
 |---|---|---|
 | 💻 [[1.C Topics\|Embedded C]] | 🧠 [[2. Microcontroller Architecture\|Architecture]] | 🔌 [[00 - Peripherals Index\|Peripherals]] |
 | ⏱️ [[RTOS Fundamentals\|RTOS + Firmware]] | 🚀 [[00 - IoT Journey Index\|IoT Journey]] | 📚 [[Glossary\|Reference]] |
-| 🧰 [[Debug Toolkit\|Debug]] | ✅ [[Checklists\|Checklists]] | 🎨 [[Theme and Fonts\|Vault design]] |
+| 🧰 [[Debug Toolkit\|Debug]] | ✅ [[Checklists\|Checklists]] | 🎨 [[00 - Vault Design Index\|Vault design]] |
 
 ## 🧪 Recently touched
 
@@ -82,9 +84,12 @@ LIMIT 8
 - Pico → [[Pico - Overview]]
 - ESP32 → [[ESP32 - Overview and Projects]]
 
+> [!info] Planned notes
+> Unresolved links are intentional: they are future lesson or project pages. [[Learning-Path]] marks them with 📝, and [[Master Syllabus]] holds the full outline.
+
 ## 🔗 Utilities
 
-[[Daily Planning]] · [[Master Syllabus]] · [[Digital Electronics]] · [[Quick Revision]] · [[Debug Toolkit]] · [[Coding Standards]] · [[Board and Pin Index]] · [[Same Task on Every Board]] · [[Glossary]] · [[Embedded Notes Audit]]
+[[Daily Planning]] · [[Master Syllabus]] · [[Study-Plan]] · [[Digital Electronics]] · [[Quick Revision]] · [[Debug Toolkit]] · [[Coding Standards]] · [[Board and Pin Index]] · [[Same Task on Every Board]] · [[Glossary]] · [[Embedded Notes Audit]] · [[Vault Audit 2026-12-26|Latest audit]]
 
 > [!note] Scope
 > General C, MCU architecture, buses and RTOS are the core. Board tracks are applied practice, not a substitute for the core.

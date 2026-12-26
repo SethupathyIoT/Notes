@@ -11,9 +11,12 @@ cssclasses: [lab-note]
 
 Eight stages, each removing a class of bugs from the next. Do not skip; the order is the safety rail.
 
+An optional Stage 0 covers digital electronics for readers who are new to circuits. Links marked 📝 point to planned notes; the outline for each lives in [[Master Syllabus]].
+
 ```mermaid
 flowchart TD
-    S1[1 · Portable C] --> S2[2 · Bits + memory]
+    S0[0 · Digital electronics] -.-> S1[1 · Portable C]
+    S1 --> S2[2 · Bits + memory]
     S2 --> S3[3 · MCU architecture]
     S3 --> S4[4 · GPIO + interrupts]
     S4 --> S5[5 · Buses + debug]
@@ -23,6 +26,10 @@ flowchart TD
     classDef now fill:#0e7490,color:#fff,stroke:#0e7490
     class S1 now
 ```
+
+## Stage 0 — Digital electronics (recommended foundation)
+
+If circuits, components, or logic gates are new, work through the [[01 Digital Electronics Study Order|Digital Electronics study order]]. Use [[00 Digital Electronics Index]] as the topic directory. This track is supporting hardware knowledge; it can run in parallel with Stage 1 without changing the core order.
 
 ## Stage 1 — C that survives firmware
 
@@ -40,8 +47,8 @@ flowchart TD
 
 ## Stage 2 — Bits, registers, memory
 
-- [[Bitwise Operations]] · [[Bit-Fields and Register Manipulation]]
-- [[Endianness]] · [[Memory-Mapped IO]] · [[Type Qualifiers: const, volatile, restrict]]
+- 📝 [[Bitwise Operations]] · 📝 [[Bit-Fields and Register Manipulation]]
+- 📝 [[Endianness]] · 📝 [[Memory-Mapped IO]] · 📝 [[Type Qualifiers: const, volatile, restrict]]
 - Pointers, arrays, structs, alignment, the linker map.
 
 ## Stage 3 — Microcontroller architecture
@@ -55,22 +62,22 @@ flowchart TD
 - [[STM32 - Bare-Metal GPIO]]
 - [[STM32 - EXTI Interrupts]] · [[STM32 - Clock, SysTick and Timers]]
 - [[PIC - Timers, Interrupts and PWM]]
-- [[Interrupts and ISRs]] · [[ISR and RTOS Interaction]]
+- 📝 [[Interrupts and ISRs]] · 📝 [[ISR and RTOS Interaction]]
 
 > [!tip] Prove the ISR
 > Toggle a spare pin at entry and exit. The scope tells you the real latency and duration.
 
 ## Stage 5 — Buses and protocol debug
 
-- [[UART]] · [[I2C]] · [[SPI]]
+- 📝 [[UART]] · [[I2C]] · 📝 [[SPI]]
 - [[04 Communication Protocols]]
-- [[Logic Analyser Basics]] · [[Protocol Decoding]]
+- 📝 [[Logic Analyser Basics]] · 📝 [[Protocol Decoding]]
 
 ## Stage 6 — RTOS
 
 - [[RTOS Fundamentals]] · [[Task Management]] · [[Scheduling Algorithms]]
 - [[Semaphores and Mutexes]] · [[Jitter]] · [[Real-Time Systems]]
-- [[Firmware Architectures]] · [[State Machines in Firmware]]
+- 📝 [[Firmware Architectures]] · 📝 [[State Machines in Firmware]]
 
 ## Stage 7 — Board bring-up
 
@@ -95,7 +102,8 @@ One board track, in this order: power → clock → GPIO → console → bus →
 
 ## Key Takeaways
 
-- Eight stages, fixed order.
+- Optional Stage 0 covers digital electronics; the core order is still C → buses → RTOS.
+- Eight core stages, fixed order.
 - Stage gates are compile-clean or test-clean.
 - Interrupts are proven with a pin, not a print.
 - One board track at a time.
@@ -107,3 +115,4 @@ One board track, in this order: power → clock → GPIO → console → bus →
 > 3. How do you prove ISR timing?
 > 4. Which order does board bring-up follow?
 > 5. What defines graduation?
+> 6. Which optional stage covers circuits before C?

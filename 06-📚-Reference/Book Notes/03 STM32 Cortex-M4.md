@@ -9,7 +9,7 @@ date: 2026-11-05
 cssclasses: [lab-note]
 ---
 
-# [[STM32]] Cortex-M4 + STM32F411RE — In Depth
+# STM32 Cortex-M4 + STM32F411RE — In Depth
 
 Tags: #embedded-systems #stm32 #cortex-m4 #study-notes
 Sources: Stm32_ppt DAY1–26 (full read, text + renders) + stm32f411re.pdf

@@ -29,6 +29,9 @@ One stage every one to two weeks, four sessions a week. The plan assumes bench a
 > [!tip] Sessions are 90 minutes
 > 10 min recall, 60 min build, 10 min measure, 10 min notes. Stop at the bell even if it is going well.
 
+> [!tip] Optional foundation track
+> If circuits and logic are new, work through the [[01 Digital Electronics Study Order|Digital Electronics study order]] before week 1 or alongside Stage 1. It supports the plan; it does not replace it.
+
 ## Weekly ritual
 
 - [ ] Recall last week's Key Takeaways
@@ -48,6 +51,7 @@ Do the stage gate only. A gate passed is a week kept; a half-read chapter is not
 - The 20-minute rule ends a rabbit hole.
 - A collapsed week still does the gate.
 - Review and soak close the plan.
+- Digital electronics is an optional foundation track, not a replacement stage.
 
 > [!question] Self-test
 > 1. Which week introduces the logic analyser?
@@ -55,3 +59,4 @@ Do the stage gate only. A gate passed is a week kept; a half-read chapter is not
 > 3. How long is a session?
 > 4. What happens in a collapsed week?
 > 5. What ends the plan?
+> 6. When can the optional digital electronics track run?

@@ -7,6 +7,9 @@ date: 2026-11-17
 
 # Embedded Notes Audit
 
+> [!info] Historical audit
+> This audit is dated 2026-11-17 and reflects the vault as it was then (91 notes). The technical corrections below remain valid. For the current structure, link state and cleanup see [[Vault Audit 2026-12-26]].
+
 ## Scope and confidence
 
 The technical accuracy review covered 89 Markdown notes. The vault now contains 91 Markdown files (18,821 lines), including the daily-planning index, template, and today's plan added on 2026-11-18. The review was static. The original board projects and complete source trees are not in this vault, so project code could not be compiled or checked on hardware or in Proteus. This review improves accuracy; it cannot certify every statement as universally true or every example as working.

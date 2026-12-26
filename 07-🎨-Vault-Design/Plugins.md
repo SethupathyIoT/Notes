@@ -11,6 +11,9 @@ cssclasses: [lab-note]
 
 Five community plugins carry the learning layer. Install from Browse with Restricted mode off, then apply these settings exactly.
 
+> [!info] Current install
+> Dataview, Banners, Iconize, Style Settings and Homepage are installed in this vault as of 2026-12-26. Git and Editing Toolbar are also enabled; MCP Connector is enabled for tooling. Iconize's folder is still named `obsidian-icon-folder`; that is its plugin id, not a missing install.
+
 ## 1. Dataview
 
 Renders the Home recent-notes table and syllabus indexes.

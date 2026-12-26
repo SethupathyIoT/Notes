@@ -72,7 +72,7 @@ BurstRead 6 bytes from 0x32, ×0.0078 g/LSB.
 NSS roles (slave in / master out-or-guard); CR1 mode bits; SR TXE/RXNE/BSY;
 Tx-only/Rx-only modes.
 
-## [[UART vs I2C vs SPI]] + selection
+## [[Communication Protocols#Comparison at a glance|UART vs I2C vs SPI]] + selection
 - Wires: UART 3 (TX/RX/GND, point-to-point) · I2C 2 (bus, ~112 nodes) ·
   SPI 4+ (bus, CS per slave). Clock: async / shared SCL / master SCLK.
   Duplex: full / half / full. Speed: baud-bound / ≤3.4 M / tens of MHz.
@@ -92,4 +92,4 @@ on logic analyzer, then build: UART terminal + I2C OLED + SPI Flash logger.
 > 1. Explain **I2C F411-verified** in your own words.
 > 2. What goes wrong on an MCU when **SPI (general)** is handled carelessly?
 > 3. Give one embedded example of **SPI F411-verified**.
-> 4. How would you test **[[UART vs I2C vs SPI]] + selection** on the bench?
+> 4. How would you test **[[Communication Protocols#Comparison at a glance|UART vs I2C vs SPI]] + selection** on the bench?

@@ -2,6 +2,7 @@
 title: Digital Electronics Study Order
 aliases:
   - Digital Electronics Learning Sequence
+  - Digital Electronics Study Order
 tags:
   - index
   - study-plan

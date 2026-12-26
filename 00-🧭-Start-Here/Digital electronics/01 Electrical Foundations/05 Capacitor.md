@@ -404,3 +404,4 @@ flowchart TD
 - [[04 Resistor]]
 - [[06 Inductor]]
 - [[03 Ohms Law]]
+- [[Capacitor]] — longer book extract with page scans

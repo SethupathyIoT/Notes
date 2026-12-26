@@ -8,7 +8,6 @@ created: 2026-12-18
 type: concept-note
 related:
   - "[[03 Ohms Law]]"
-  - "[[Voltage Divider]]"
   - "[[05 Capacitor]]"
   - "[[06 Inductor]]"
 ---
@@ -261,7 +260,7 @@ $$
 
 ### 5. Voltage Divider
 
-A [[Voltage Divider|**voltage divider**]] uses two or more series resistors to produce a fraction of the input voltage. The output is taken across one part of the resistor chain.
+A [[03 Ohms Law#Voltage-divider circuit|**voltage divider**]] uses two or more series resistors to produce a fraction of the input voltage. The output is taken across one part of the resistor chain.
 
 For two resistors, with output measured across $R_2$:
 
@@ -680,6 +679,5 @@ flowchart LR
 ## Related Notes
 
 - [[03 Ohms Law]]
-- [[Voltage Divider]]
 - [[05 Capacitor]]
 - [[06 Inductor]]

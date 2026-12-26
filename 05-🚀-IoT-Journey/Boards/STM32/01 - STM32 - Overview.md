@@ -165,6 +165,9 @@ More books and datasheets: [[Datasheets and Books]].
 
 Paths are relative to `Embedded/STM32/` unless they start with `STM32/` (the top-level `STM32` folder).
 
+> [!info] Planned project notes
+> Some rows link to planned project notes that are not written yet. They are kept here as the next-step list; a link becomes active when the note is created.
+
 | Note | Main folders | File dates | What it covers |
 |---|---|---|---|
 | [[STM32 - Bare-Metal GPIO]] | `code/CMSIS/1.led` to `4.lcd`, `code/Cube_IDE/STM32/Led_Blink`, `Button_with_led`, `IDR_senosr`, `Github/Code/LED_Blink`, `Button_interface`, `driver_CMSIS`, `linux`, `LCD_16X2` | Feb to Oct 2026 | LED, buttons, 7-segment digit, 16x2 LCD, sensor input |
@@ -176,6 +179,8 @@ Paths are relative to `Embedded/STM32/` unless they start with `STM32/` (the top
 | [[STM32 - I2C (EEPROM and LCD)]] | `code/CMSIS/protocols/I2C`, `code/Cube_IDE/STM32/I2c_*` and `I2C_*`, `code/STM32_HAL/I2C_*`, `Bluepill/HAL/I2C_EEPROM_READ`, `code/HAL_CAN/I2c_16x2_HAL` | Mar to Aug 2026 | 24-series EEPROM, PCF8574 LCD backpack, STM32 to ESP32 |
 | [[STM32 - SPI (EEPROM, MAX7219, Board-to-Board)]] | `code/STM32_HAL/SPI_EEPROM`, `SPI_Dot_Matrix`, `BluePill_SPI_Transmite`, `F411re_SPI_REC` | Aug 2026 | 25-series EEPROM, LED matrix, Blue Pill to Nucleo |
 | [[STM32 - CAN Bus]] | `code/HAL_CAN/CAL_rec_BLUE`, `CAN_Transmite_f44re`, `STM32/can`, `STM32/cantest`, `code/STM32_HAL/CAN_Test_blue` | Jul to Aug 2026 | Blue Pill and F446RE talking over CAN at 500 kbit/s |
+
+Start with the numbered [[00 - STM32 Projects Index|STM32 projects sequence]]: LED blink, button debounce, then EXTI interrupts.
 
 My path through these folders:
 

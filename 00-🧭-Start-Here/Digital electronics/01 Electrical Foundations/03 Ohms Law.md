@@ -1,5 +1,8 @@
 ---
 title: Ohms Law
+aliases:
+  - Ohms Law
+  - Ohm's Law
 tags:
   - electronics
   - digital-electronics
