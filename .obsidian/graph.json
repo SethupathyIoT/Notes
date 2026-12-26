@@ -8,42 +8,42 @@
   "collapse-color-groups": true,
   "colorGroups": [
     {
-      "query": "path:\"01-💻-Embedded-C\"",
+      "query": "path:\"01-Embedded-C\"",
       "color": {
         "a": 1,
         "rgb": 947344
       }
     },
     {
-      "query": "path:\"02-🧠-Microcontroller-Architecture\"",
+      "query": "path:\"02-Microcontroller-Architecture\"",
       "color": {
         "a": 1,
         "rgb": 6241732
       }
     },
     {
-      "query": "path:\"03-🔌-Peripherals-and-Protocols\"",
+      "query": "path:\"03-Peripherals-and-Protocols\"",
       "color": {
         "a": 1,
         "rgb": 3120708
       }
     },
     {
-      "query": "path:\"04-⏱️-RTOS-and-Firmware\"",
+      "query": "path:\"04-RTOS-and-Firmware\"",
       "color": {
         "a": 1,
         "rgb": 11817737
       }
     },
     {
-      "query": "path:\"05-🚀-IoT-Journey\"",
+      "query": "path:\"05-IoT-Journey\"",
       "color": {
         "a": 1,
         "rgb": 12723548
       }
     },
     {
-      "query": "path:\"06-📚-Reference\"",
+      "query": "path:\"06-Reference\"",
       "color": {
         "a": 1,
         "rgb": 4804695
