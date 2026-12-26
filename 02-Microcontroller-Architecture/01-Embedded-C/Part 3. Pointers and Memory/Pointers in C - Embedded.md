@@ -34,6 +34,8 @@ int *p = &value;  /* p points to value */
 
 Initialize pointers before use. A pointer left uninitialized has an indeterminate value; reading or dereferencing it is not safe.
 
+![[Attachments/pointer-memory.svg]]
+
 ## Pointers and arrays
 
 In most expressions, an array expression is converted to a pointer to its first element. The array and the resulting pointer are different things:

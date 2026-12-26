@@ -429,6 +429,10 @@ Practical layout:
 
 *Reference image: Practical Electronics for Inventors, 4th Edition, printed page 345.*
 
+![[Attachments/Capacitor/Book Page 375.png]]
+
+*Reference image: Practical Electronics for Inventors, 4th Edition, printed page 346.*
+
 #### D. Power-supply ripple filtering
 
 A capacitor after a rectifier stores charge near voltage peaks and supplies the load between peaks, reducing ripple. The required capacitance depends on load current, ripple frequency, and allowed ripple voltage.

@@ -24,6 +24,8 @@ A **peripheral** is a hardware function in a microcontroller system that handles
 | Communication | UART/USART, SPI, I²C, CAN, USB and others | Data exchange with other devices |
 | System support | Clock/reset, interrupt controller, DMA, power control | Coordination and efficient use of the MCU |
 
+![[Attachments/mcu-peripherals.svg]]
+
 ## Storage and registers
 
 - **Flash or other program NVM** retains code without power. Erase granularity, endurance, write time, and whether code can execute during programming are device-specific.
@@ -47,6 +49,8 @@ A **GPIO** pin can be configured for input or output, subject to the pin's elect
 | Alternate function | Pin is connected to a peripheral signal | UART TX, timer output, SPI clock, etc. |
 
 An unconnected high-impedance input can float and change state due to leakage or noise. A Schmitt-trigger input uses different rising and falling thresholds to improve switching with slow edges; it does not remove every kind of noise. Switch bounce is handled by suitable hardware or software debounce, with the interval chosen for the switch and application.
+
+![[Attachments/pull-up-resistor.svg]]
 
 GPIO is commonly used for buttons, LEDs with current-limiting components, chip-select signals, and simple digital sensors. Before connecting a load, compare the MCU's **absolute maximum ratings**, input thresholds, output-current limits, and aggregate port limits with the circuit. A GPIO pin is not a power driver: motors, relays, and other loads usually need a suitable driver stage and protection.
 

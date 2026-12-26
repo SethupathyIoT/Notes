@@ -331,7 +331,7 @@ void T_delay_ms(uint32_t ms)
 
 Each pass waits for one timer update period. With the stated timer clock and prescaler that period is nominally 1 ms; register setup and polling add a small amount of execution time, so the function is not an exact 1 ms wall-clock delay.
 
-##  `Cube_IDE/STM32/UART_FULL_Duplex` - a TIM2 1 s blink, no UART
+## `Cube_IDE/STM32/UART_FULL_Duplex` - a TIM2 1 s blink, no UART
 
 `Embedded/STM32/code/Cube_IDE/STM32/UART_FULL_Duplex/Core/Src/main.c`
 

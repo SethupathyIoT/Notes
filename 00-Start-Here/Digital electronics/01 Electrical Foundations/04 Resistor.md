@@ -207,6 +207,8 @@ $$
 \boxed{R_T = R_1 + R_2 + R_3 + \cdots}
 $$
 
+![[Attachments/series-parallel.svg]]
+
 > [!example] Example: Series resistance
 > Given:
 > - $R_1 = 100\,\Omega$
@@ -268,6 +270,8 @@ $$
 \boxed{V_{\text{out}} = V_{\text{in}}\frac{R_2}{R_1 + R_2}}
 $$
 
+![[Attachments/voltage-divider.svg]]
+
 > [!example] Example: Voltage divider
 > Given:
 > - Input voltage: $12\,\text{V}$
@@ -315,6 +319,8 @@ A lower tolerance percentage means the resistance is more precise.
 
 Many through-hole resistors use coloured bands to show their resistance value and tolerance.
 
+![[Attachments/resistor-color-code-chart.png]]
+
 For a common four-band resistor:
 
 | Band | Meaning |
@@ -359,6 +365,8 @@ Common tolerance bands include gold for ±5%, silver for ±10%, and brown for ±
 > \boxed{R = 4{,}700\,\Omega = 4.7\,\text{k}\Omega \; (\pm 5\%)}
 > $$
 
+![[Attachments/resistor-color-code.svg]]
+
 ### 8. Common Types of Resistors
 
 | Type | Main characteristic | Common use |
@@ -379,6 +387,8 @@ A digital input can behave unpredictably when it is left unconnected. This condi
 - A **pull-down resistor** connects the input to ground through a resistor. The default input state becomes LOW.
 
 The resistor provides a defined logic state while allowing another circuit element, such as a switch or open-drain output, to change the signal.
+
+![[Attachments/pull-up-resistor.svg]]
 
 ### 10. Resistor in an RC Circuit
 
@@ -488,6 +498,8 @@ where $\rho$ is resistivity in $\Omega\,\text{m}$, $L$ is conductor length in me
 ### Steps: Connect an LED to an ESP32 GPIO
 
 Use a series resistor to limit the LED current.
+
+![[Attachments/led-current-limit.svg]]
 
 1. Connect an ESP32 GPIO output pin to one end of the $270\,\Omega$ resistor.
 2. Connect the other end of the resistor to the LED anode, the longer leg.

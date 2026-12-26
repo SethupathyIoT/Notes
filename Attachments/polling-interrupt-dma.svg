@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-labelledby="title desc">
+  <title id="title">Polling, interrupt and DMA compared</title>
+  <desc id="desc">Polling checks a status bit repeatedly. An interrupt makes the CPU run a handler. DMA moves a block between a peripheral and memory while the CPU does other work.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="560" rx="24" fill="#f6f8fc"/>
+  <text x="32" y="44" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#14243a">Three ways firmware can learn that a peripheral needs service</text>
+  <text x="32" y="72" font-family="Arial, sans-serif" font-size="15" fill="#475569">They can be combined. The right choice depends on latency, data rate, CPU budget and hardware support.</text>
+
+  <rect x="40" y="105" width="320" height="340" rx="16" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="60" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">1. Polling</text>
+  <text x="60" y="168" font-family="Arial, sans-serif" font-size="12.5" fill="#334155">The CPU reads a status bit at chosen intervals.</text>
+
+  <g font-family="Arial, sans-serif" font-size="13" text-anchor="middle">
+    <rect x="60" y="205" width="240" height="42" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="180" y="231" fill="#1e3a8a">CPU reads the status bit</text>
+    <rect x="60" y="270" width="240" height="42" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="180" y="296" fill="#1e3a8a">Is data ready?</text>
+    <rect x="60" y="335" width="240" height="42" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="180" y="361" fill="#166534">Consume the data</text>
+  </g>
+  <g stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+    <path d="M180 247 V265"/>
+    <path d="M180 312 V330"/>
+  </g>
+  <path d="M300 291 C330 291 330 226 305 226" fill="none" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <text x="303" y="258" font-family="Arial, sans-serif" font-size="10" fill="#2563eb">no</text>
+  <text x="188" y="325" font-family="Arial, sans-serif" font-size="11" fill="#166534">yes</text>
+  <text x="60" y="407" font-family="Arial, sans-serif" font-size="12" fill="#475569">Simple, but the CPU spends time checking.</text>
+  <text x="60" y="426" font-family="Arial, sans-serif" font-size="12" fill="#475569">Detection is delayed by the polling interval.</text>
+
+  <rect x="380" y="105" width="320" height="340" rx="16" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="400" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#5b21b6">2. Interrupt</text>
+  <text x="400" y="168" font-family="Arial, sans-serif" font-size="12.5" fill="#334155">The peripheral requests service;</text>
+  <text x="400" y="185" font-family="Arial, sans-serif" font-size="12.5" fill="#334155">the CPU runs an ISR.</text>
+
+  <g font-family="Arial, sans-serif" font-size="13" text-anchor="middle">
+    <rect x="400" y="205" width="280" height="42" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+    <text x="540" y="231" fill="#5b21b6">Peripheral raises an interrupt request</text>
+    <rect x="400" y="270" width="280" height="42" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+    <text x="540" y="296" fill="#5b21b6">CPU pauses and runs the ISR</text>
+    <rect x="400" y="335" width="280" height="42" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="540" y="361" fill="#166534">Return to the interrupted code</text>
+  </g>
+  <g stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+    <path d="M540 247 V265"/>
+    <path d="M540 312 V330"/>
+  </g>
+  <text x="400" y="407" font-family="Arial, sans-serif" font-size="12" fill="#475569">Low latency, but shared data and ISR timing</text>
+  <text x="400" y="426" font-family="Arial, sans-serif" font-size="12" fill="#475569">still need careful design.</text>
+
+  <rect x="720" y="105" width="340" height="340" rx="16" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <text x="740" y="142" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#166534">3. DMA</text>
+  <text x="740" y="168" font-family="Arial, sans-serif" font-size="12.5" fill="#334155">A DMA controller moves a block between a peripheral</text>
+  <text x="740" y="186" font-family="Arial, sans-serif" font-size="12.5" fill="#334155">and memory.</text>
+
+  <g font-family="Arial, sans-serif" font-size="12" text-anchor="middle">
+    <rect x="740" y="210" width="90" height="42" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="785" y="235" fill="#1e3a8a">Peripheral</text>
+    <rect x="845" y="210" width="90" height="42" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="890" y="235" fill="#9a3412">DMA</text>
+    <rect x="950" y="210" width="90" height="42" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="995" y="235" fill="#166534">Memory</text>
+    <rect x="845" y="300" width="90" height="42" rx="10" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+    <text x="890" y="326" fill="#334155">CPU</text>
+  </g>
+  <g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M832 222 H843"/>
+    <path d="M845 241 H834"/>
+    <path d="M937 222 H948"/>
+    <path d="M950 241 H939"/>
+    <path d="M890 288 V258"/>
+  </g>
+  <text x="945" y="303" font-family="Arial, sans-serif" font-size="10.5" fill="#475569">setup + completion</text>
+  <text x="740" y="407" font-family="Arial, sans-serif" font-size="12" fill="#475569">Efficient for blocks, but buffer ownership, cache</text>
+  <text x="740" y="426" font-family="Arial, sans-serif" font-size="12" fill="#475569">and error handling still matter.</text>
+
+  <text x="32" y="500" font-family="Arial, sans-serif" font-size="14" fill="#475569">They can be combined: a timer can trigger an ADC, DMA can move the samples, and an interrupt can report a completed block.</text>
+</svg>

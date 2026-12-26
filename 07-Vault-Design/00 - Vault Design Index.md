@@ -28,7 +28,7 @@ How this vault looks and runs: setup order, theme, CSS, graph view, plugins and 
 
 - [[Plugins]] — community plugins and exact settings
 
-The working folders are under [[Home# Sections|Home → Sections]]. For the course itself, start at [[Learning-Path]].
+The working folders are under [[Home#Sections|Home → Sections]]. For the course itself, start at [[Learning-Path]].
 
 ## Key Takeaways
 

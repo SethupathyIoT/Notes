@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Microcontroller block diagram</title>
+  <desc id="desc">A CPU core, memory, interrupt controller and DMA controller share internal buses with GPIO, timer, analog and communication peripherals. A pin multiplexer shares physical pins.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="620" rx="24" fill="#f6f8fc"/>
+  <text x="32" y="44" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#14243a">A microcontroller combines a CPU, memory and peripherals on one chip</text>
+  <text x="32" y="72" font-family="Arial, sans-serif" font-size="15" fill="#475569">Blocks communicate over internal buses; pin multiplexing shares physical pins among peripherals.</text>
+
+  <rect x="40" y="95" width="1020" height="470" rx="20" fill="#ffffff" stroke="#64748b" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="60" y="122" font-family="Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#64748b">MICROCONTROLLER</text>
+
+  <rect x="70" y="145" width="230" height="80" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="185" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1e3a8a">CPU core</text>
+  <text x="185" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#334155">fetch, decode, execute</text>
+  <text x="185" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#475569">hardware interrupt entry</text>
+
+  <rect x="340" y="135" width="290" height="100" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="485" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#166534">Memory</text>
+  <text x="485" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#334155">Flash / ROM: program</text>
+  <text x="485" y="203" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#334155">SRAM: data and stack</text>
+  <text x="485" y="221" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#334155">CPU and peripheral registers</text>
+
+  <rect x="70" y="252" width="560" height="32" rx="10" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <text x="350" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#334155">internal address / data / control buses</text>
+
+  <rect x="70" y="315" width="230" height="85" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="185" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#5b21b6">Interrupt controller</text>
+  <text x="185" y="364" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#334155">priorities and pending flags</text>
+  <text x="185" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#334155">wakes the CPU on an event</text>
+
+  <rect x="340" y="315" width="290" height="85" rx="14" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="485" y="342" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#9a3412">DMA controller</text>
+  <text x="485" y="364" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#334155">moves blocks between peripheral and memory</text>
+  <text x="485" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#334155">the CPU is involved at setup and completion</text>
+
+  <rect x="670" y="135" width="360" height="295" rx="16" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="690" y="162" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#475569">Peripherals</text>
+
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="690" y="180" width="160" height="58" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="770" y="204" font-size="13.5" font-weight="700" fill="#1e3a8a">GPIO</text>
+    <text x="770" y="224" font-size="11" fill="#334155">digital input / output</text>
+
+    <rect x="865" y="180" width="160" height="58" rx="12" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+    <text x="945" y="204" font-size="13.5" font-weight="700" fill="#115e59">Timers / PWM</text>
+    <text x="945" y="224" font-size="11" fill="#334155">timing and waveforms</text>
+
+    <rect x="690" y="250" width="160" height="58" rx="12" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="770" y="274" font-size="13.5" font-weight="700" fill="#9a3412">ADC / DAC</text>
+    <text x="770" y="294" font-size="11" fill="#334155">analog conversion</text>
+
+    <rect x="865" y="250" width="160" height="58" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+    <text x="945" y="274" font-size="13.5" font-weight="700" fill="#5b21b6">UART / SPI / I2C</text>
+    <text x="945" y="294" font-size="11" fill="#334155">serial communication</text>
+
+    <rect x="690" y="320" width="160" height="58" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+    <text x="770" y="344" font-size="13.5" font-weight="700" fill="#5b21b6">CAN / USB</text>
+    <text x="770" y="364" font-size="11" fill="#334155">higher-level links</text>
+
+    <rect x="865" y="320" width="160" height="58" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="945" y="344" font-size="13.5" font-weight="700" fill="#166534">Watchdog / RTC</text>
+    <text x="945" y="364" font-size="11" fill="#334155">recovery and time</text>
+  </g>
+  <text x="850" y="405" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" fill="#64748b">These blocks are memory-mapped on most 32-bit MCUs.</text>
+
+  <rect x="670" y="455" width="360" height="70" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2"/>
+  <text x="850" y="484" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#9d174d">Pin multiplexer</text>
+  <text x="850" y="505" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.5" fill="#334155">selects which peripheral or GPIO uses each physical pin</text>
+
+  <g stroke="#334155" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+    <path d="M185 225 V247"/>
+    <path d="M485 235 V247"/>
+    <path d="M185 284 V310"/>
+    <path d="M485 284 V310"/>
+    <path d="M630 268 H665"/>
+    <path d="M850 430 V450"/>
+  </g>
+
+  <text x="40" y="595" font-family="Arial, sans-serif" font-size="14" fill="#475569">Exact blocks, addresses and pin functions vary by device. Check the datasheet and reference manual.</text>
+</svg>

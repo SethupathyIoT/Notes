@@ -25,6 +25,12 @@ tags: [digital-logic, ttl, cmos, cpu, architecture]
 
 Do not treat all devices in a named family as interchangeable. Some have different supply ranges, output drive, thresholds, pinouts, and input tolerance.
 
+## CPU architecture
+
+![[Attachments/cpu-block-diagram.svg]]
+
+A processor fetches instructions, decodes them, executes the operation and writes the result. The program counter, registers, ALU and control logic form the core; memory and I/O sit on internal buses.
+
 ## Common logic IC functions
 
 | Function | Example part family / device | Verify |

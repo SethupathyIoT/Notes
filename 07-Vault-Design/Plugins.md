@@ -33,7 +33,7 @@ Frontmatter `banner: "![[Attachments/circuit-banner.svg]]"`, height 220, fade on
 | Path | Icon |
 |---|---|
 | `00-Start-Here` | compass |
-| `01-Embedded-C` | code-2 |
+| `02-Microcontroller-Architecture/01-Embedded-C` | code-2 |
 | `02-Microcontroller-Architecture` | cpu |
 | `03-Peripherals-and-Protocols` | cable |
 | `04-RTOS-and-Firmware` | timer |

@@ -33,6 +33,8 @@ Neither is inherently faster in every system. Modern high-speed links often seri
 - **Synchronous links** provide a clock or timing reference along with data. SPI and ordinary I²C use a clock signal; other synchronous interfaces may embed timing in the signal.
 - **Asynchronous UART** sends framed data without a separate clock wire. Both ends configure compatible bit timing and frame settings; start and stop bits help the receiver find each frame.
 
+![[Attachments/uart_frame.svg]]
+
 The labels describe how timing is coordinated, not whether a system is reliable or fast.
 
 ## Direction of data flow

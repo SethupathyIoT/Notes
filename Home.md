@@ -36,8 +36,8 @@ cssclasses: [home, cards]
 
 ```mermaid
 flowchart LR
- A0[ Digital electronics] -.-> A[ C]
- A[ C] --> B[ Bits] --> C[ Core] --> D[ GPIO] --> E[ Buses] --> F[ RTOS] --> G[ Ship]
+    A0[Digital electronics] -.-> A[C]
+    A[C] --> B[Bits] --> C[Core] --> D[GPIO] --> E[Buses] --> F[RTOS] --> G[Ship]
     classDef hot fill:#0e7490,color:#fff,stroke:#0e7490
     class A hot
 ```

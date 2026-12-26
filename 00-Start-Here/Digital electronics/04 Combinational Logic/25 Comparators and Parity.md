@@ -21,6 +21,8 @@ related:
 
 ---
 
+![[Attachments/comparator-parity.svg]]
+
 ## Magnitude comparator
 
 For two unsigned words A and B, a comparator produces three mutually exclusive results:

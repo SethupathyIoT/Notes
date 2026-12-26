@@ -23,6 +23,8 @@ related:
 
 ![Capacitor schematic symbols: non-polarized, polarized and variable](../_assets/capacitor-symbols.svg)
 
+![[Attachments/capacitor-field-and-curve.svg]]
+
 > [!important] Two placements, two jobs
 > - **Coupling:** capacitor in series with a signal path. It blocks steady DC while allowing changing signal components to pass.
 > - **Decoupling/bypass:** capacitor in parallel between supply and ground. It provides a local path for supply noise and transient current.

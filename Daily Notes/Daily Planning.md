@@ -17,7 +17,8 @@ New daily pages are created only when you open the command; Obsidian does not pr
 
 ## Pages
 
-- [[2026-11-27]] — most recent daily note
+- [[2026-12-26]] — most recent daily note
+- [[2026-11-27]]
 - [[2026-11-18]]
 - [[2026-11-05]] — first daily note, older layout
 

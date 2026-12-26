@@ -10,6 +10,8 @@ difficulty: intermediate
 
 Firmware can notice peripheral activity by checking for it, reacting to an interrupt, or arranging for hardware to move a block of data. These approaches can be combined; none is best for every workload.
 
+![[Attachments/polling-interrupt-dma.svg]]
+
 ## Polling
 
 The CPU reads a status bit or register at chosen intervals.

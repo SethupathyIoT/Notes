@@ -44,6 +44,8 @@ $$
 V_{out}=V_{in}\frac{R_2}{R_1+R_2}
 $$
 
+![[Attachments/voltage-divider.svg]]
+
 > [!example] Divider calculation
 > Let $V_{in}=12\,V$, $R_1=2\,k\Omega$, and $R_2=1\,k\Omega$.
 >
@@ -366,6 +368,8 @@ $$
 ### 6. Practical resistor selection for an LED
 
 An LED is not an ohmic component. Its forward voltage depends on its current, temperature, and device characteristics. A series resistor is commonly used to limit the LED current.
+
+![[Attachments/led-current-limit.svg]]
 
 For a supply, LED forward voltage, and series resistor:
 

@@ -1,16 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 420" role="img" aria-labelledby="t d">
-<title id="t">Digital electronics study path</title><desc id="d">Five stages connect signals, binary data, logic design, stateful systems, and processor architecture.</desc>
-<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#1e3a5f"/></linearGradient></defs>
-<rect width="1500" height="420" rx="30" fill="url(#bg)"/>
-<text x="64" y="76" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#e2e8f0">A visual route through digital electronics</text>
-<text x="64" y="112" font-family="Arial,sans-serif" font-size="17" fill="#cbd5e1">Start with the signal. Follow the bit. Build the system.</text>
-<g font-family="Arial,sans-serif">
-<rect x="65" y="170" width="230" height="148" rx="20" fill="#dbeafe"/><text x="92" y="210" font-size="15" font-weight="700" fill="#1d4ed8">01 · FOUNDATION</text><text x="92" y="250" font-size="23" font-weight="700" fill="#0f172a">Signals &amp; bits</text><text x="92" y="282" font-size="15" fill="#334155">voltages → 0 and 1</text>
-<rect x="355" y="170" width="230" height="148" rx="20" fill="#ccfbf1"/><text x="382" y="210" font-size="15" font-weight="700" fill="#0f766e">02 · REPRESENT</text><text x="382" y="250" font-size="23" font-weight="700" fill="#0f172a">Numbers &amp; codes</text><text x="382" y="282" font-size="15" fill="#334155">bits → meaning</text>
-<rect x="645" y="170" width="230" height="148" rx="20" fill="#ede9fe"/><text x="672" y="210" font-size="15" font-weight="700" fill="#7c3aed">03 · DESIGN</text><text x="672" y="250" font-size="23" font-weight="700" fill="#0f172a">Logic &amp; arithmetic</text><text x="672" y="282" font-size="15" fill="#334155">truth tables → gates</text>
-<rect x="935" y="170" width="230" height="148" rx="20" fill="#ffedd5"/><text x="962" y="210" font-size="15" font-weight="700" fill="#c2410c">04 · REMEMBER</text><text x="962" y="250" font-size="23" font-weight="700" fill="#0f172a">State &amp; timing</text><text x="962" y="282" font-size="15" fill="#334155">flip-flops → machines</text>
-<rect x="1225" y="170" width="230" height="148" rx="20" fill="#dcfce7"/><text x="1252" y="210" font-size="15" font-weight="700" fill="#15803d">05 · INTEGRATE</text><text x="1252" y="250" font-size="23" font-weight="700" fill="#0f172a">Systems</text><text x="1252" y="282" font-size="15" fill="#334155">memory → CPU → I/O</text>
-</g>
-<g stroke="#94a3b8" stroke-width="4" fill="none"><path d="M300 244 H345 M590 244 H635 M880 244 H925 M1170 244 H1215"/></g><g fill="#94a3b8"><path d="M345 244 l-13 -8 v16 z M635 244 l-13 -8 v16 z M925 244 l-13 -8 v16 z M1215 244 l-13 -8 v16 z"/></g>
-<text x="66" y="370" font-family="Arial,sans-serif" font-size="15" fill="#cbd5e1">Each stage has a focused note, worked examples, and diagrams stored locally in this vault.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 420" role="img" aria-labelledby="t d">
+  <title id="t">Digital electronics study path</title>
+  <desc id="d">Seven folders move from electrical foundations through semiconductors, digital foundations, combinational logic, sequential logic, system architecture, and hardware interfaces.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect width="1800" height="420" rx="30" fill="url(#bg)"/>
+  <text x="64" y="76" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#e2e8f0">A visual route through digital electronics</text>
+  <text x="64" y="112" font-family="Arial, sans-serif" font-size="17" fill="#cbd5e1">Start with the signal. Follow the bit. Build the system.</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="60" y="170" width="210" height="160" rx="20" fill="#dbeafe"/>
+    <text x="82" y="205" font-size="13" font-weight="700" fill="#1d4ed8">01 · ELECTRICAL</text>
+    <text x="82" y="243" font-size="18" font-weight="700" fill="#0f172a">Electrical</text>
+    <text x="82" y="267" font-size="18" font-weight="700" fill="#0f172a">foundations</text>
+    <text x="82" y="299" font-size="12.5" fill="#334155">voltage, current, passives</text>
+
+    <rect x="300" y="170" width="210" height="160" rx="20" fill="#ccfbf1"/>
+    <text x="322" y="205" font-size="13" font-weight="700" fill="#0f766e">02 · SEMICONDUCTORS</text>
+    <text x="322" y="243" font-size="18" font-weight="700" fill="#0f172a">Semiconductor</text>
+    <text x="322" y="267" font-size="18" font-weight="700" fill="#0f172a">switching</text>
+    <text x="322" y="299" font-size="12.5" fill="#334155">diodes, transistors</text>
+
+    <rect x="540" y="170" width="210" height="160" rx="20" fill="#ede9fe"/>
+    <text x="562" y="205" font-size="13" font-weight="700" fill="#7c3aed">03 · DIGITAL</text>
+    <text x="562" y="243" font-size="18" font-weight="700" fill="#0f172a">Digital</text>
+    <text x="562" y="267" font-size="18" font-weight="700" fill="#0f172a">foundations</text>
+    <text x="562" y="299" font-size="12.5" fill="#334155">signals, numbers, Boolean</text>
+
+    <rect x="780" y="170" width="210" height="160" rx="20" fill="#ffedd5"/>
+    <text x="802" y="205" font-size="13" font-weight="700" fill="#c2410c">04 · COMBINATIONAL</text>
+    <text x="802" y="243" font-size="18" font-weight="700" fill="#0f172a">Combinational</text>
+    <text x="802" y="267" font-size="18" font-weight="700" fill="#0f172a">logic</text>
+    <text x="802" y="299" font-size="12.5" fill="#334155">MUX, encoders, arithmetic</text>
+
+    <rect x="1020" y="170" width="210" height="160" rx="20" fill="#dcfce7"/>
+    <text x="1042" y="205" font-size="13" font-weight="700" fill="#15803d">05 · SEQUENTIAL</text>
+    <text x="1042" y="243" font-size="18" font-weight="700" fill="#0f172a">Sequential</text>
+    <text x="1042" y="267" font-size="18" font-weight="700" fill="#0f172a">logic</text>
+    <text x="1042" y="299" font-size="12.5" fill="#334155">flip-flops, counters, FSMs</text>
+
+    <rect x="1260" y="170" width="210" height="160" rx="20" fill="#fce7f3"/>
+    <text x="1282" y="205" font-size="13" font-weight="700" fill="#be185d">06 · ARCHITECTURE</text>
+    <text x="1282" y="243" font-size="18" font-weight="700" fill="#0f172a">System</text>
+    <text x="1282" y="267" font-size="18" font-weight="700" fill="#0f172a">architecture</text>
+    <text x="1282" y="299" font-size="12.5" fill="#334155">logic, memory, CPU</text>
+
+    <rect x="1500" y="170" width="210" height="160" rx="20" fill="#e2e8f0"/>
+    <text x="1522" y="205" font-size="13" font-weight="700" fill="#334155">07 · INTERFACES</text>
+    <text x="1522" y="243" font-size="18" font-weight="700" fill="#0f172a">Hardware</text>
+    <text x="1522" y="267" font-size="18" font-weight="700" fill="#0f172a">interfaces</text>
+    <text x="1522" y="299" font-size="12.5" fill="#334155">displays, clocks, power</text>
+  </g>
+
+  <g stroke="#94a3b8" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M273 250 H296"/>
+    <path d="M513 250 H536"/>
+    <path d="M753 250 H776"/>
+    <path d="M993 250 H1016"/>
+    <path d="M1233 250 H1256"/>
+    <path d="M1473 250 H1496"/>
+  </g>
+
+  <text x="66" y="375" font-family="Arial, sans-serif" font-size="15" fill="#cbd5e1">Each folder has focused notes, worked examples and diagrams stored locally in this vault.</text>
 </svg>

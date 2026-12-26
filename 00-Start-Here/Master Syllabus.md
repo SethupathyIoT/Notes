@@ -253,6 +253,8 @@ Main file: [[1.C Topics]]
 
 ### 1.7 Build and Toolchain
 
+![[Attachments/c_compilation_process.png]]
+
 - [ ] **1.7.1 [[Compilation Process]]** (high)
   - [ ] Stages: preprocess, compile, assemble, link
   - [ ] Object files, static libraries, symbols

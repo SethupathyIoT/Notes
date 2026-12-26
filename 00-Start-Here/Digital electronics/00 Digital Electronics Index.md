@@ -22,6 +22,8 @@ status: evergreen
 > [!abstract] Start here
 > A structured reference for digital electronics, from signals and semiconductor components to logic design, state machines, converters, memory, programmable logic, and processor architecture. Core digital logic is separated from supporting electronics used to build reliable hardware.
 
+![[Attachments/study-roadmap.svg]]
+
 ## Learning route
 
 Follow the folders in this order. The note numbers continue from 03 through 36.
