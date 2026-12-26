@@ -8,14 +8,14 @@ date: 2026-12-26
 # Vault Audit 2026-12-26
 
 > [!abstract] Scope
-> This is the follow-up to [[Embedded Notes Audit]]. It fixes navigation, progress metadata, duplicate/artifact cleanup and plugin setup. It does **not** repeat the electrical/technical review of the content. Counts are from 2026-12-26.
+> This is the follow-up to [[Embedded Notes Audit]]. It fixes navigation, progress metadata, duplicate/artifact cleanup, plugin setup, emoji removal and study images. It does **not** repeat the electrical/technical review of the content. Counts are from 2026-12-26.
 
 ## Snapshot
 
 | Metric | 2026-11-17 audit | 2026-12-26 |
 |---|---|---|
 | Markdown notes | 91 | 139 |
-| Words / lines | not recorded | 180,386 / 26,099 |
+| Words / lines | not recorded | 180,390 / 26,099 |
 | Unresolved wikilinks | 496 across 145 targets | 458 across 112 targets |
 | Notes unreachable from Home | not measured | 0 |
 | Enabled plugins not installed | 4 | 0 |
