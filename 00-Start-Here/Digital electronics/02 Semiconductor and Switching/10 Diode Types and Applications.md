@@ -31,18 +31,18 @@ Symbols are functional identifiers, not package drawings. The exact symbol can d
 
 ## Type comparison
 
-| Type | Construction / behavior | Typical use | Important checks |
-|---|---|---|---|
-| General PN rectifier | PN junction, moderate switching speed | Rectification, reverse protection | $V_{RRM}$, average and surge current, thermal resistance |
-| Small-signal switching | Small junction, low stored charge | Signal steering, switching | Forward current, capacitance, reverse recovery |
-| Schottky | Metal-semiconductor junction | Low-voltage, fast rectification | Leakage, reverse voltage, surge current |
-| Zener | Controlled reverse breakdown | Shunt reference, clamp | Zener voltage at test current, dynamic resistance, power |
-| Avalanche | Controlled avalanche breakdown | Clamping, protection | Pulse energy, waveform, clamping voltage |
-| TVS | Optimized transient suppression | ESD and surge protection | Working standoff, breakdown, clamp voltage, pulse rating |
-| LED | Radiative recombination | Indicator, display, illumination | Forward current, $V_F$, thermal limits, optical ratings |
-| Photodiode | Light generates photocurrent | Optical receiver, light sensing | Responsivity, dark current, capacitance, bias |
-| Varactor | Reverse voltage changes junction capacitance | RF tuning | Capacitance range, Q, voltage, RF parasitics |
-| PIN | Intrinsic layer between P and N | RF switching, photodetection | Frequency, bias, insertion loss, power |
+| Type                   | Construction / behavior                      | Typical use                       | Important checks                                         |
+| ---------------------- | -------------------------------------------- | --------------------------------- | -------------------------------------------------------- |
+| General PN rectifier   | PN junction, moderate switching speed        | Rectification, reverse protection | $V_{RRM}$, average and surge current, thermal resistance |
+| Small-signal switching | Small junction, low stored charge            | Signal steering, switching        | Forward current, capacitance, reverse recovery           |
+| Schottky               | Metal-semiconductor junction                 | Low-voltage, fast rectification   | Leakage, reverse voltage, surge current                  |
+| Zener                  | Controlled reverse breakdown                 | Shunt reference, clamp            | Zener voltage at test current, dynamic resistance, power |
+| Avalanche              | Controlled avalanche breakdown               | Clamping, protection              | Pulse energy, waveform, clamping voltage                 |
+| TVS                    | Optimized transient suppression              | ESD and surge protection          | Working standoff, breakdown, clamp voltage, pulse rating |
+| LED                    | Radiative recombination                      | Indicator, display, illumination  | Forward current, $V_F$, thermal limits, optical ratings  |
+| Photodiode             | Light generates photocurrent                 | Optical receiver, light sensing   | Responsivity, dark current, capacitance, bias            |
+| Varactor               | Reverse voltage changes junction capacitance | RF tuning                         | Capacitance range, Q, voltage, RF parasitics             |
+| PIN                    | Intrinsic layer between P and N              | RF switching, photodetection      | Frequency, bias, insertion loss, power                   |
 
 ## Applications and design checks
 
