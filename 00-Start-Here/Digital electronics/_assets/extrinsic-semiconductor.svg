@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+<rect width="1100" height="520" rx="24" fill="#101827"/>
+<text x="550" y="48" fill="#f8fafc" font-size="30" text-anchor="middle" font-family="Arial" font-weight="bold">Extrinsic Semiconductor (Doped Silicon)</text>
+<rect x="35" y="80" width="500" height="390" rx="18" fill="#1e293b"/><text x="285" y="120" fill="#e2e8f0" font-size="25" text-anchor="middle" font-family="Arial">N-type: donor doping</text>
+<g stroke="#94a3b8" stroke-width="4" fill="#38bdf8">
+<path d="M125 210 L225 170 L325 210 L225 250 Z M125 310 L225 270 L325 310 L225 350 Z M125 210 L125 310 M225 170 L225 270 M325 210 L325 310 M225 250 L225 350"/>
+<circle cx="125" cy="210" r="16"/><circle cx="225" cy="170" r="16"/><circle cx="325" cy="210" r="16"/><circle cx="225" cy="250" r="21" fill="#f59e0b"/><circle cx="125" cy="310" r="16"/><circle cx="225" cy="270" r="16"/><circle cx="325" cy="310" r="16"/><circle cx="225" cy="350" r="16"/>
+</g>
+<text x="225" y="255" fill="#111827" font-size="15" text-anchor="middle" font-family="Arial" font-weight="bold">P</text>
+<text x="285" y="405" fill="#fbbf24" font-size="20" text-anchor="middle" font-family="Arial">Extra electron available</text><text x="285" y="438" fill="#cbd5e1" font-size="18" text-anchor="middle" font-family="Arial">Electrons are majority carriers</text>
+<rect x="565" y="80" width="500" height="390" rx="18" fill="#1e293b"/><text x="815" y="120" fill="#e2e8f0" font-size="25" text-anchor="middle" font-family="Arial">P-type: acceptor doping</text>
+<g stroke="#94a3b8" stroke-width="4" fill="#38bdf8">
+<path d="M685 210 L785 170 L885 210 L785 250 Z M685 310 L785 270 L885 310 L785 350 Z M685 210 L685 310 M785 170 L785 270 M885 210 L885 310 M785 250 L785 350"/>
+<circle cx="685" cy="210" r="16"/><circle cx="785" cy="170" r="16"/><circle cx="885" cy="210" r="16"/><circle cx="785" cy="250" r="21" fill="#a78bfa"/><circle cx="685" cy="310" r="16"/><circle cx="785" cy="270" r="16"/><circle cx="885" cy="310" r="16"/><circle cx="785" cy="350" r="16"/>
+</g>
+<text x="785" y="255" fill="#111827" font-size="15" text-anchor="middle" font-family="Arial" font-weight="bold">B</text>
+<text x="815" y="405" fill="#c4b5fd" font-size="20" text-anchor="middle" font-family="Arial">One bond has a hole</text><text x="815" y="438" fill="#cbd5e1" font-size="18" text-anchor="middle" font-family="Arial">Holes are majority carriers</text>
+<text x="550" y="500" fill="#94a3b8" font-size="16" text-anchor="middle" font-family="Arial">Conceptual diagrams, not to scale</text>
+</svg>

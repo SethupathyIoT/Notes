@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470">
+<rect width="1100" height="470" rx="24" fill="#101827"/>
+<text x="550" y="48" fill="#f8fafc" font-size="30" text-anchor="middle" font-family="Arial" font-weight="bold">Intrinsic Semiconductor (Pure Silicon)</text>
+<rect x="45" y="85" width="475" height="330" rx="18" fill="#1e293b"/>
+<text x="282" y="125" fill="#e2e8f0" font-size="23" text-anchor="middle" font-family="Arial">Silicon crystal</text>
+<g stroke="#94a3b8" stroke-width="4" fill="#38bdf8">
+<path d="M140 205 L250 165 L360 205 L250 245 Z M140 315 L250 275 L360 315 L250 355 Z M140 205 L140 315 M250 165 L250 275 M360 205 L360 315 M250 245 L250 355"/>
+<circle cx="140" cy="205" r="17"/><circle cx="250" cy="165" r="17"/><circle cx="360" cy="205" r="17"/><circle cx="250" cy="245" r="17"/><circle cx="140" cy="315" r="17"/><circle cx="250" cy="275" r="17"/><circle cx="360" cy="315" r="17"/><circle cx="250" cy="355" r="17"/>
+</g>
+<text x="282" y="395" fill="#cbd5e1" font-size="19" text-anchor="middle" font-family="Arial">No intentional impurity atoms</text>
+<rect x="550" y="85" width="505" height="330" rx="18" fill="#1e293b"/>
+<text x="802" y="125" fill="#e2e8f0" font-size="23" text-anchor="middle" font-family="Arial">Energy-band model</text>
+<rect x="635" y="165" width="330" height="55" fill="#2563eb" opacity=".85"/><text x="800" y="200" fill="white" font-size="21" text-anchor="middle" font-family="Arial">Conduction band</text>
+<rect x="635" y="305" width="330" height="55" fill="#0f766e"/><text x="800" y="340" fill="white" font-size="21" text-anchor="middle" font-family="Arial">Valence band</text>
+<path d="M635 220 H965 M635 305 H965" stroke="#fbbf24" stroke-width="2" stroke-dasharray="7 7"/>
+<text x="800" y="270" fill="#fbbf24" font-size="22" text-anchor="middle" font-family="Arial">Energy gap (Eg)</text>
+<text x="800" y="390" fill="#cbd5e1" font-size="18" text-anchor="middle" font-family="Arial">Thermal energy creates electron–hole pairs</text>
+</svg>

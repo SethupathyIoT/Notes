@@ -39,6 +39,31 @@ Electrons occupy allowed energy ranges in a solid. The valence band contains bou
 
 Silicon and germanium are elemental semiconductors. A pure material is intrinsic; adding controlled impurities creates an extrinsic semiconductor.
 
+### Intrinsic semiconductor
+
+An **intrinsic semiconductor** is a pure semiconductor with no intentional impurity doping.
+
+- At absolute zero, the valence band is full and the conduction band is empty.
+- At ordinary temperatures, thermal energy can move some electrons into the conduction band.
+- Each freed electron leaves a **hole** in the valence band, so electrons and holes are generated in pairs.
+- Electron and hole concentrations are equal: **n = p**.
+- Its conductivity is relatively low and increases as temperature rises.
+
+![Intrinsic silicon crystal and energy-band concept](../_assets/intrinsic-semiconductor.svg)
+
+### Extrinsic semiconductor
+
+An **extrinsic semiconductor** is made by adding a small, controlled amount of impurity atoms to a pure semiconductor. This process is called **doping**. Doping increases conductivity by increasing the number of available charge carriers.
+
+- **Donor impurity:** usually a Group V atom, such as phosphorus. It contributes an extra electron and produces **N-type** material.
+- **Acceptor impurity:** usually a Group III atom, such as boron. It can accept an electron, leaving a hole, and produces **P-type** material.
+- N-type material has electrons as majority carriers; P-type material has holes as majority carriers.
+- Both types still contain electrons and holes. Doping changes their relative concentrations; the semiconductor as a whole remains electrically neutral.
+
+![N-type donor doping and P-type acceptor doping](../_assets/extrinsic-semiconductor.svg)
+
+**Key distinction:** Intrinsic means pure semiconductor; extrinsic means intentionally doped semiconductor.
+
 ## N-type and P-type material
 
 Donor dopants contribute extra mobile electrons, making electrons the majority carriers in N-type material. Acceptor dopants create holes, making holes the majority carriers in P-type material. Both electrons and holes exist in either type; “majority” and “minority” describe their relative concentrations.
