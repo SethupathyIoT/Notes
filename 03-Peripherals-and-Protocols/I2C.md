@@ -26,7 +26,7 @@ Bus drivers use open-drain/open-collector outputs. A device pulls a line low by 
 - A **start** is an SDA high-to-low transition while SCL is high. A **stop** is an SDA low-to-high transition while SCL is high.
 - A repeated start is a start condition without a stop before it. The bus stays busy and the transfer changes direction.
 
-![[Attachments/i2c_bus.svg]]
+![[Attachments/i2c_bus.svg|1104]]
 
 | Speed mode | Clock | Who uses it |
 |---|---|---|

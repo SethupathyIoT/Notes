@@ -21,7 +21,7 @@ Current through a coil creates magnetic flux. When the current changes, the flux
 
 
 
-![[Attachments/inductor-field.svg]]
+![[Attachments/inductor-field.svg|1104]]
 
 ![Inductor schematic symbols, magnetic core and circuit applications](../_assets/inductor-symbols-and-circuits.svg)
 

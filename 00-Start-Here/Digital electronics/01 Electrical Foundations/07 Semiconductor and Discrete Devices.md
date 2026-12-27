@@ -35,7 +35,7 @@ Electrons occupy allowed energy ranges in a solid. The valence band contains bou
 
 ![Conceptual semiconductor energy bands and PN junction structure](../_assets/semiconductor-foundations.svg)
 
-![[Attachments/energy-bands.svg]]
+![[Attachments/energy-bands.svg|1104]]
 
 Silicon and germanium are elemental semiconductors. A pure material is intrinsic; adding controlled impurities creates an extrinsic semiconductor.
 
