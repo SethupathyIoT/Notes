@@ -24,7 +24,7 @@ related:
 
 ## Symbol and terminals
 
-![NPN and PNP transistor symbols](../_assets/bjt-symbols.svg)
+![[Pasted image 20261229082822.png]]
 
 ![NPN low-side switch](../_assets/bjt-low-side.svg)
 
