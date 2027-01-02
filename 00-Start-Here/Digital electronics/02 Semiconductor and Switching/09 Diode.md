@@ -78,15 +78,15 @@ A diode has a nonlinear current-voltage characteristic. A fixed â€œ0.7 V diodeâ€
 
 ![Diode current voltage characteristic](../_assets/diode-iv.svg)
 
-| Parameter | Meaning | Why it matters |
-|---|---|---|
-| $V_F$ | Forward voltage at a stated current | Sets voltage drop and power |
-| $I_F$ | Forward current | Must remain within continuous and surge limits |
-| $V_{RRM}$ | Repetitive peak reverse voltage | Must exceed expected reverse stress |
-| $I_R$ | Reverse leakage current | Can matter in low-power or high-temperature circuits |
-| $P_D$ | Power dissipation | Must remain within thermal limits |
-| $t_{rr}$ | Reverse-recovery time | Matters in fast switching and converters |
-| $C_J$ | Junction capacitance | Affects high-speed and RF circuits |
+| Parameter | Meaning                             | Why it matters                                       |
+| --------- | ----------------------------------- | ---------------------------------------------------- |
+| $V_F$     | Forward voltage at a stated current | Sets voltage drop and power                          |
+| $I_F$     | Forward current                     | Must remain within continuous and surge limits       |
+| $V_{RRM}$ | Repetitive peak reverse voltage     | Must exceed expected reverse stress                  |
+| $I_R$     | Reverse leakage current             | Can matter in low-power or high-temperature circuits |
+| $P_D$     | Power dissipation                   | Must remain within thermal limits                    |
+| $t_{rr}$  | Reverse-recovery time               | Matters in fast switching and converters             |
+| $C_J$     | Junction capacitance                | Affects high-speed and RF circuits                   |
 
 For a conducting diode, a first-order power estimate is:
 
@@ -101,17 +101,17 @@ The actual safe operating point must be checked against the datasheet's current,
 
 ## Diode types
 
-| Type | Main property | Common application |
-|---|---|---|
-| PN rectifier | General-purpose one-way conduction | AC-to-DC rectifiers, reverse protection |
-| Signal/switching | Small junction and fast switching | Signal steering and logic |
-| Schottky | Metal-semiconductor junction, often lower $V_F$ and fast switching | Low-voltage rectification, clamps |
-| Zener | Specified reverse-breakdown operation | Reference and shunt regulation |
-| TVS | Designed to clamp short transients | ESD and surge protection |
-| LED | Emits light under forward current | Indicators and displays |
-| Photodiode | Converts light into photocurrent | Optical sensing |
-| Varactor | Voltage-dependent junction capacitance | RF tuning |
-| PIN | Wide intrinsic region | RF switching and photodetection |
+| Type             | Main property                                                      | Common application                      |
+| ---------------- | ------------------------------------------------------------------ | --------------------------------------- |
+| PN rectifier     | General-purpose one-way conduction                                 | AC-to-DC rectifiers, reverse protection |
+| Signal/switching | Small junction and fast switching                                  | Signal steering and logic               |
+| Schottky         | Metal-semiconductor junction, often lower $V_F$ and fast switching | Low-voltage rectification, clamps       |
+| Zener            | Specified reverse-breakdown operation                              | Reference and shunt regulation          |
+| TVS              | Designed to clamp short transients                                 | ESD and surge protection                |
+| LED              | Emits light under forward current                                  | Indicators and displays                 |
+| Photodiode       | Converts light into photocurrent                                   | Optical sensing                         |
+| Varactor         | Voltage-dependent junction capacitance                             | RF tuning                               |
+| PIN              | Wide intrinsic region                                              | RF switching and photodetection         |
 
 ### Schottky versus PN diode
 
